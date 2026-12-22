@@ -45,7 +45,7 @@ nav.topnav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);bac
 .back-link:hover{opacity:1;color:var(--green-deep)}
 
 /* HERO */
-.p-hero{position:relative;overflow:hidden;padding:90px 0 70px}
+.p-hero{position:relative;overflow:hidden;padding:130px 0 70px}
 .p-hero .blob{top:-260px;right:-300px}
 .p-hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
 @media (max-width:860px){.p-hero .container{grid-template-columns:1fr}}
@@ -128,16 +128,69 @@ nav.topnav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);bac
 
 footer.p-footer{padding:36px 0;text-align:center;font-family:var(--font-mono);font-size:11px;color:var(--gray-2);text-transform:uppercase;letter-spacing:.06em}
 </style>
+<link rel="stylesheet" href="nav.css" />
+<script src="nav.js" defer></script>
 </head>
 <body>
 
-<nav class="topnav">
+<!-- NAV -->
+<nav class="topnav" id="topnav">
   <div class="nav-inner">
-    <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-black.png" alt="CSeekers" style="height:34px;width:auto;display:block"></a>
-    <a href="index.html" class="back-link"><span>←</span> Volver al inicio</a>
-      <a href="blog/index.html" class="back-link">Blog</a>
+    <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-black.png" alt="CSeekers" style="height:37.5px;width:auto;display:block"></a>
+    <ul class="nav-links">
+      <li class="has-sub">
+        <a href="index.html#servicios" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <ul class="subnav">
+          <li><a href="Gestion de Google Ads.html">Google Ads</a></li>
+          <li><a href="Gestion de Meta Ads.html">Meta Ads</a></li>
+          <li><a href="Gestion de SEO.html">SEO</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#metodo">Método</a></li>
+      <li><a href="Servicio de Diagnostico.html">Diagnóstico</a></li>
+      <li><a href="index.html#caso">Caso real</a></li>
+      <li><a href="recursos/index.html">Recursos</a></li>
+      <li><a href="Respaldo y sustento.html" aria-current="page">Nosotros</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="blog/index.html">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="Agendar Sesion.html" class="nav-cta">Agendar sesión →</a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+    </button>
   </div>
 </nav>
+
+<!-- MOBILE SHEET -->
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<aside class="mobile-sheet" id="mobileSheet" aria-hidden="true">
+  <div class="sheet-head">
+    <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-white.png" alt="CSeekers" style="height:37.5px;width:auto;display:block"></a>
+    <button class="sheet-close" id="sheetClose" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+    </button>
+  </div>
+  <div class="sheet-divider"></div>
+  <nav class="sheet-links" aria-label="Menú móvil">
+    <a href="index.html#servicios">Servicios</a>
+    <a href="Gestion de Google Ads.html" class="sub">Google Ads</a>
+    <a href="Gestion de Meta Ads.html" class="sub">Meta Ads</a>
+    <a href="Gestion de SEO.html" class="sub">SEO</a>
+    <a href="index.html#metodo">Método</a>
+    <a href="Servicio de Diagnostico.html">Diagnóstico</a>
+    <a href="index.html#caso">Caso real</a>
+    <a href="recursos/index.html">Recursos</a>
+    <a href="Respaldo y sustento.html" aria-current="page">Nosotros</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="blog/index.html">Blog</a>
+  </nav>
+  <div class="sheet-ctas">
+    <a href="Agendar Sesion.html" class="nav-cta">Agendar sesión →</a>
+  </div>
+</aside>
+
 
 <header class="p-hero" data-screen-label="Hero perfil">
   <div class="blob"></div>

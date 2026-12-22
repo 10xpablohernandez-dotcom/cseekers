@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Genera sitemap.xml recorriendo los .html del sitio (raiz y /blog).
+ * Genera sitemap.xml recorriendo los .html del sitio (raiz, /blog y /recursos).
  *
  * Reglas:
  *  - Se excluye cualquier pagina con <meta name="robots" content="noindex">.
@@ -18,7 +18,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const SCAN_DIRS = ['.', 'blog'];
+const SCAN_DIRS = ['.', 'blog', 'recursos'];
 const OUT = path.join(ROOT, 'sitemap.xml');
 
 // Prioridad por tipo de pagina. Es una señal debil para Google, pero
@@ -27,7 +27,8 @@ function priorityFor(rel) {
   if (rel === 'index.html') return '1.0';
   if (/^Gestion de /.test(rel)) return '0.9';
   if (/^Servicio de Diagnostico/.test(rel)) return '0.9';
-  if (rel === 'blog/index.html') return '0.8';
+  if (rel === 'blog/index.html' || rel === 'recursos/index.html') return '0.8';
+  if (rel.startsWith('recursos/')) return '0.7';
   if (rel.startsWith('blog/')) return '0.7';
   if (/^(Agendar|Cronograma|Respaldo)/.test(rel)) return '0.6';
   return '0.4';

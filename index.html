@@ -1557,23 +1557,6 @@
   .closing-chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 44px; }
   .closing-chips span { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; color: rgba(255,255,255,0.8); border: 1px solid rgba(255,255,255,0.18); padding: 9px 16px; border-radius: 999px; }
 
-  /* Home: navegación con submenú de servicios */
-  .nav-links > li { position: relative; }
-  .nav-links .has-sub > a { display: inline-flex; align-items: center; gap: 6px; }
-  .nav-links .has-sub > a svg { transition: transform 0.2s ease; }
-  .nav-links .has-sub:hover > a svg, .nav-links .has-sub:focus-within > a svg { transform: rotate(180deg); }
-  .nav-links .has-sub::after { content: ""; position: absolute; left: -16px; right: -16px; top: 100%; height: 16px; }
-  .subnav { position: absolute; top: calc(100% + 14px); left: -18px; min-width: 190px; padding: 8px; list-style: none; background: #fff; border: 1px solid var(--gray-line); border-radius: var(--radius-card); box-shadow: var(--shadow-hover); opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s; z-index: 110; }
-  .has-sub:hover .subnav, .has-sub:focus-within .subnav { opacity: 1; visibility: visible; transform: none; }
-  .nav-links .subnav a { display: block; padding: 10px 14px; border-radius: 4px; font-size: 14px; font-weight: 500; opacity: 1; white-space: nowrap; }
-  .nav-links .subnav a:hover { background: var(--surface-2); color: var(--green-deep); }
-  .nav-links { gap: 30px; }
-  @media (max-width: 1040px) {
-    .nav-links, .nav-actions { display: none; }
-    .nav-burger { display: block; }
-  }
-  .sheet-links a.sub { font-size: 18px; font-weight: 600; padding: 8px 0 8px 18px; color: rgba(255,255,255,0.75); }
-
   /* Home: servicios */
   .services { background: var(--bg); }
   .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 10px; }
@@ -1597,6 +1580,7 @@
   .entry-banner p { font-size: 16px; color: var(--gray); line-height: 1.5; max-width: 620px; flex: 1 1 360px; }
   .entry-banner p strong { color: var(--black); }
 </style>
+<link rel="stylesheet" href="nav.css" />
 </head>
 <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0a0a0a"/><circle cx="100" cy="100" r="60" fill="#39FF14"/><text x="100" y="115" font-family="monospace" font-weight="bold" font-size="34" fill="#0a0a0a" text-anchor="middle">CS</text></svg></template>
 <body>
@@ -1617,6 +1601,7 @@
       <li><a href="#metodo">Método</a></li>
       <li><a href="Servicio de Diagnostico.html">Diagnóstico</a></li>
       <li><a href="#caso">Caso real</a></li>
+      <li><a href="recursos/index.html">Recursos</a></li>
       <li><a href="Respaldo y sustento.html">Nosotros</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="blog/index.html">Blog</a></li>
@@ -1648,6 +1633,7 @@
     <a href="#metodo">Método</a>
     <a href="Servicio de Diagnostico.html">Diagnóstico</a>
     <a href="#caso">Caso real</a>
+    <a href="recursos/index.html">Recursos</a>
     <a href="Respaldo y sustento.html">Nosotros</a>
     <a href="#faq">FAQ</a>
     <a href="blog/index.html">Blog</a>
