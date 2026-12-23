@@ -76,6 +76,7 @@ const NAV = `<nav class="blog-nav">
       <a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a>
       <a href="../Gestion%20de%20SEO.html">SEO</a>
       <a href="../Servicio%20de%20Diagnostico.html">Diagnostico</a>
+      <a href="../recursos/index.html">Recursos</a>
       <a href="../Agendar%20Sesion.html" class="blog-nav-cta">Agendar llamada</a>
     </div>
   </div>
@@ -88,6 +89,7 @@ const FOOTER = `<footer class="blog-footer">
     <div class="blog-footer-links">
       <a href="../index.html">Inicio</a>
       <a href="index.html">Blog</a>
+      <a href="../recursos/index.html">Recursos</a>
       <a href="../Respaldo%20y%20sustento.html">Respaldo</a>
       <a href="../Aviso%20de%20Privacidad.html">Aviso de privacidad</a>
     </div>
