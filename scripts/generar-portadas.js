@@ -25,12 +25,12 @@ const art = {
 };
 
 const covers = [
-  ['indice', 'Recursos CSeekers', 'Vende tickets<br>altos.', 'Guías interactivas'],
-  ['precio-y-margen', 'Recurso 01 · Oferta y números', '¿Tu margen<br>aguanta<br>anunciar?', 'Calculadora de costo máximo'],
-  ['meses-sin-intereses', 'Recurso 02 · Cobro', 'Meses sin<br>intereses, sin<br>misterio.', 'Calculadora de comisiones'],
-  ['seguimiento-y-no-show', 'Recurso 03 · Del lead a la cita', 'Citas que sí<br>llegan.', 'Mensajes de ejemplo'],
-  ['venta-en-consulta', 'Recurso 04 · Consulta', 'Del gancho al<br>ticket alto.', 'Guion y objeciones'],
-  ['listo-para-anunciar', 'Recurso 05 · Pauta', '¿Listo para<br>anunciar?', 'Semáforo de 10 preguntas']
+  ['indice', 'Recursos CSeekers', 'Vende a otras<br>empresas,<br>paso a paso.', 'Cinco guías sencillas'],
+  ['precio-y-margen', 'Guía 1 · Tus números', '¿Cuánto ganas<br>en cada<br>venta?', 'Con calculadora'],
+  ['meses-sin-intereses', 'Guía 2 · Formas de pago', 'Facilita<br>el pago.', 'Con calculadora'],
+  ['seguimiento-y-no-show', 'Guía 3 · Seguimiento', 'Reuniones<br>que sí<br>ocurren.', 'Con mensajes de ejemplo'],
+  ['venta-en-consulta', 'Guía 4 · La venta', 'Presenta y<br>cierra la<br>venta.', 'Cinco pasos'],
+  ['listo-para-anunciar', 'Guía 5 · Anuncios', '¿Listo para<br>anunciar?', 'Semáforo de 10 preguntas']
 ];
 
 const page = (slug, eyebrow, title, chip) => `<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">

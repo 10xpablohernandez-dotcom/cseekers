@@ -15,9 +15,7 @@ body { overflow-x: hidden; }
 .stagebar a:hover { border-color: var(--black); color: var(--black); }
 .stagebar a[aria-current="page"] { background: var(--black); border-color: var(--black); color: #fff; }
 
-/* ---------- Selector de giro ---------- */
-.giro { margin-top: 32px; }
-.giro-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-2); display: block; margin-bottom: 10px; }
+/* ---------- Grupos de botones ---------- */
 .seg { display: flex; gap: 8px; flex-wrap: wrap; }
 .seg button { font: 600 14px var(--font-body); padding: 11px 18px; border: 1px solid var(--gray-line); border-radius: var(--radius); background: #fff; color: var(--ink); cursor: pointer; }
 .seg button:hover { border-color: var(--black); }
@@ -55,6 +53,28 @@ body { overflow-x: hidden; }
 .card strong { display: block; font-family: var(--font-display); font-size: 18px; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 6px; }
 .card p { font-size: 14.5px !important; margin: 0 !important; }
 
+/* ---------- Bloques de libro de texto ---------- */
+.box-t { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-2); margin-bottom: 12px; }
+.intro { display: grid; gap: 14px; padding-bottom: 48px; }
+.goals, .vocab, .summary { border: 1px solid var(--gray-line); border-radius: var(--radius-card); padding: 22px 24px; }
+.goals { border-color: var(--black); }
+.goals ul, .summary ul { margin-bottom: 0 !important; }
+.goals li:last-child, .summary li:last-child { margin-bottom: 0; }
+.vocab { background: var(--surface-2); }
+.vocab dl > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid var(--gray-line); }
+.vocab dl > div:first-child { border-top: 0; padding-top: 0; }
+.vocab dl > div:last-child { padding-bottom: 0; }
+.vocab dt { font-weight: 700; font-size: 15px; }
+.vocab dd { font-size: 15px; line-height: 1.55; color: #333; }
+@media (max-width: 560px) { .vocab dl > div { grid-template-columns: 1fr; gap: 2px; } }
+.example { background: var(--green-haze); border-radius: var(--radius-card); padding: 22px 24px; margin: 22px 0; }
+.example .box-t { color: var(--ink); }
+.example > :last-child { margin-bottom: 0 !important; }
+.math { font-family: var(--font-mono); font-size: 15px !important; background: #fff; border-radius: var(--radius); padding: 10px 14px; overflow-wrap: anywhere; }
+.summary { background: var(--black); border-color: var(--black); }
+.summary .box-t { color: var(--green); }
+.art .summary li { color: #fff; }
+
 /* ---------- Escalera de valor ---------- */
 .ladder { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; align-items: end; margin: 22px 0 0; }
 .ladder button { text-align: left; border: 1px solid var(--gray-line); background: #fff; border-radius: var(--radius-card); padding: 16px 14px; cursor: pointer; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
@@ -74,7 +94,10 @@ body { overflow-x: hidden; }
 /* ---------- Calculadoras ---------- */
 .calc { border: 1px solid var(--black); border-radius: var(--radius-lg); overflow: hidden; margin: 24px 0; }
 .calc-head { background: var(--black); color: #fff; padding: 16px 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.calc-head span:last-child { color: var(--green); }
+.calc-head { align-items: center; }
+.help-btn { font: 700 13px var(--font-body); background: var(--green); color: var(--black); border: 0; border-radius: var(--radius-pill); padding: 9px 16px; cursor: pointer; }
+.help-btn:hover { box-shadow: var(--glow-accent-sm); }
+.hint { display: block; font-size: 12.5px; line-height: 1.45; color: var(--gray); margin-top: 6px; }
 .calc-body { padding: 22px; }
 .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
 .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; line-height: 1.35; }
@@ -104,6 +127,25 @@ table.cmp th, table.cmp td { text-align: right; padding: 10px 12px; border-botto
 table.cmp th:first-child, table.cmp td:first-child { text-align: left; }
 table.cmp th { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray-2); font-weight: 500; }
 table.cmp tr.on td { background: var(--green-haze); font-weight: 700; }
+
+/* ---------- Ventana de ayuda ---------- */
+dialog.help { width: min(640px, calc(100% - 28px)); max-height: 86vh; margin: auto; padding: 0; border: 1px solid var(--black); border-radius: var(--radius-lg); overflow: hidden; color: var(--ink); }
+dialog.help[open] { display: flex; flex-direction: column; }
+dialog.help::backdrop { background: rgba(10,10,10,0.62); }
+.help-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: var(--black); color: #fff; padding: 14px 16px 14px 22px; }
+.art .help-head h3 { margin: 0; color: #fff; font-size: 18px; }
+.help-x { flex: none; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(255,255,255,0.12); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
+.help-x:hover { background: rgba(255,255,255,0.24); }
+.help-body { padding: 20px 22px 24px; overflow-y: auto; overscroll-behavior: contain; }
+.help-body h4 { font-size: 16px; margin: 20px 0 8px; }
+.help-steps { list-style: none; counter-reset: paso; margin: 16px 0 0; }
+.art .help-steps li { counter-increment: paso; position: relative; padding: 0 0 16px 40px; margin: 0; }
+.help-steps li::before { content: counter(paso); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; background: var(--black); color: var(--green); font: 700 12px/26px var(--font-mono); text-align: center; }
+.help-steps strong { display: block; }
+.help-steps span { display: block; font-size: 15px; line-height: 1.55; }
+.help-steps .src { color: var(--gray); font-size: 14px; margin-top: 2px; }
+.help-ok { font: 700 15px var(--font-body); background: var(--green); color: var(--black); border: 0; border-radius: var(--radius); padding: 13px 26px; cursor: pointer; margin-top: 6px; }
+html:has(dialog.help[open]) { overflow: hidden; }
 
 /* ---------- Ejemplo de anuncio ---------- */
 .ads { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 20px 0; }
