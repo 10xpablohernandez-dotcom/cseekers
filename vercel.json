@@ -1,5 +1,109 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node scripts/build-sitemap.js && node scripts/inject-gtm.js",
-  "outputDirectory": "dist"
+  "buildCommand": "node scripts/build-sitemap.js && node scripts/inject-gtm.js && node scripts/urls-limpias.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Agendar%20Sesion",
+      "destination": "/agendar",
+      "permanent": true
+    },
+    {
+      "source": "/Agendar Sesion",
+      "destination": "/agendar",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso%20de%20Privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso de Privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/Confirmacion%20Diagnostico",
+      "destination": "/confirmacion",
+      "permanent": true
+    },
+    {
+      "source": "/Confirmacion Diagnostico",
+      "destination": "/confirmacion",
+      "permanent": true
+    },
+    {
+      "source": "/Cronograma%20Diagnostico",
+      "destination": "/cronograma-diagnostico",
+      "permanent": true
+    },
+    {
+      "source": "/Cronograma Diagnostico",
+      "destination": "/cronograma-diagnostico",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion%20de%20Anuncios%20y%20SEO",
+      "destination": "/anuncios-y-seo",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion de Anuncios y SEO",
+      "destination": "/anuncios-y-seo",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion%20de%20Google%20Ads",
+      "destination": "/google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion de Google Ads",
+      "destination": "/google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion%20de%20Meta%20Ads",
+      "destination": "/meta-ads",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion de Meta Ads",
+      "destination": "/meta-ads",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion%20de%20SEO",
+      "destination": "/seo",
+      "permanent": true
+    },
+    {
+      "source": "/Gestion de SEO",
+      "destination": "/seo",
+      "permanent": true
+    },
+    {
+      "source": "/Respaldo%20y%20sustento",
+      "destination": "/nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Respaldo y sustento",
+      "destination": "/nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Servicio%20de%20Diagnostico",
+      "destination": "/diagnostico",
+      "permanent": true
+    },
+    {
+      "source": "/Servicio de Diagnostico",
+      "destination": "/diagnostico",
+      "permanent": true
+    }
+  ]
 }
