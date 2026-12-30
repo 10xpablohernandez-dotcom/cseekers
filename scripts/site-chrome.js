@@ -27,26 +27,46 @@ const SERVICIOS = [
   ['seo', 'SEO', 'Gestion%20de%20SEO.html'],
 ];
 
+const METODOLOGIAS = [
+  ['metodologia-servicios', 'Para empresas de servicios', 'metodologia-servicios.html'],
+  ['metodologia-tiendas', 'Para tiendas en línea', 'metodologia-tiendas-en-linea.html'],
+];
+
 /**
  * @param {object} o
  * @param {string} o.root     '' en la raíz, '../' en blog/ y recursos/
- * @param {string} o.current  página activa: home, google-ads, meta-ads, seo, servicios, diagnostico, recursos, nosotros, blog
+ * @param {string} o.current  página activa: home, google-ads, meta-ads, seo, servicios,
+ *                            metodologia-servicios, metodologia-tiendas, nosotros, recursos, blog
  * @param {boolean} o.dark    true si la portada es oscura (menú transparente con texto blanco arriba)
  */
 function menu({ root = '', current = '', dark = false } = {}) {
   const home = current === 'home' ? '' : `${root}index.html`;
   const inicio = current === 'home' ? '#top' : home;
   const cur = (k) => (k === current ? ' aria-current="page"' : '');
-  const enServicios = current === 'servicios' || SERVICIOS.some(([k]) => k === current);
+  /* Cada entrada: [clave, texto, enlace, subpáginas] */
   const links = [
-    ['', 'Método', `${home}#metodo`],
-    ['diagnostico', 'Diagnóstico', `${root}Servicio%20de%20Diagnostico.html`],
-    ['', 'Caso real', `${home}#caso`],
-    ['recursos', 'Recursos', `${root}recursos/index.html`],
+    ['home', 'Inicio', inicio],
+    ['servicios', 'Servicios', `${home}#servicios`, SERVICIOS],
+    ['metodologia', 'Metodología', `${home}#como-vendes`, METODOLOGIAS],
     ['nosotros', 'Nosotros', `${root}Respaldo%20y%20sustento.html`],
-    ['', 'FAQ', `${home}#faq`],
+    ['recursos', 'Recursos', `${root}recursos/index.html`],
     ['blog', 'Blog', `${root}blog/index.html`],
+    ['faq', 'FAQ', `${home}#faq`],
   ];
+  const escritorio = ([k, t, h, sub]) => {
+    if (!sub) return `      <li><a href="${h}"${cur(k)}>${t}</a></li>`;
+    const activa = k === current || sub.some(([s]) => s === current);
+    return `      <li class="has-sub${activa ? ' is-current' : ''}">
+        <a href="${h}" aria-haspopup="true">${t} ${ICON.chevron}</a>
+        <ul class="subnav">
+${sub.map(([s, st, sh]) => `          <li><a href="${root}${sh}"${cur(s)}>${st}</a></li>`).join('\n')}
+        </ul>
+      </li>`;
+  };
+  const movil = ([k, t, h, sub]) => [
+    `    <a href="${h}"${sub ? '' : cur(k)}>${t}</a>`,
+    ...(sub || []).map(([s, st, sh]) => `    <a href="${root}${sh}" class="sub"${cur(s)}>${st}</a>`),
+  ].join('\n');
   const agendar = `${root}Agendar%20Sesion.html`;
   return `<!-- MENU -->
 <a href="#contenido" class="skip-link">Saltar al contenido</a>
@@ -54,13 +74,7 @@ function menu({ root = '', current = '', dark = false } = {}) {
   <div class="nav-inner">
     <a href="${inicio}" class="logo" aria-label="CSeekers, inicio"><img class="logo-tinta" src="${root}assets/cseekers-logo-black.png" alt="" width="86" height="38"><img class="logo-luz" src="${root}assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
     <ul class="nav-links">
-      <li class="has-sub${enServicios ? ' is-current' : ''}">
-        <a href="${home}#servicios" aria-haspopup="true">Servicios ${ICON.chevron}</a>
-        <ul class="subnav">
-${SERVICIOS.map(([k, t, h]) => `          <li><a href="${root}${h}"${cur(k)}>${t}</a></li>`).join('\n')}
-        </ul>
-      </li>
-${links.map(([k, t, h]) => `      <li><a href="${h}"${k ? cur(k) : ''}>${t}</a></li>`).join('\n')}
+${links.map(escritorio).join('\n')}
     </ul>
     <div class="nav-actions">
       <a href="${agendar}" class="nav-cta">Agendar sesión ${ICON.arrow}</a>
@@ -79,9 +93,7 @@ ${links.map(([k, t, h]) => `      <li><a href="${h}"${k ? cur(k) : ''}>${t}</a><
     </button>
   </div>
   <nav class="sheet-links" aria-label="Menú móvil">
-    <a href="${home}#servicios">Servicios</a>
-${SERVICIOS.map(([k, t, h]) => `    <a href="${root}${h}" class="sub"${cur(k)}>${t}</a>`).join('\n')}
-${links.map(([k, t, h]) => `    <a href="${h}"${k ? cur(k) : ''}>${t}</a>`).join('\n')}
+${links.map(movil).join('\n')}
   </nav>
   <div class="sheet-ctas">
     <a href="${agendar}" class="nav-cta">Agendar sesión ${ICON.arrow}</a>
@@ -96,13 +108,19 @@ function pie({ root = '' } = {}) {
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="${root}index.html" class="footer-logo" aria-label="CSeekers, inicio"><img src="${root}assets/cseekers-logo-white.png" alt="" width="86" height="38" loading="lazy"></a>
-      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO optimizados al margen.</p>
+      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO medidos por lo que te queda.</p>
     </div>
     <div>
       <h2>Servicios</h2>
       <ul>
 ${SERVICIOS.map(([, t, h]) => `        <li><a href="${root}${h}">${t}</a></li>`).join('\n')}
-        <li><a href="${root}Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
+        <li><a href="${root}Servicio%20de%20Diagnostico.html">Diagnóstico para tiendas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Metodología</h2>
+      <ul>
+${METODOLOGIAS.map(([, t, h]) => `        <li><a href="${root}${h}">${t}</a></li>`).join('\n')}
       </ul>
     </div>
     <div>
@@ -111,6 +129,7 @@ ${SERVICIOS.map(([, t, h]) => `        <li><a href="${root}${h}">${t}</a></li>`)
         <li><a href="${root}Respaldo%20y%20sustento.html">Nosotros</a></li>
         <li><a href="${root}recursos/index.html">Recursos</a></li>
         <li><a href="${root}blog/index.html">Blog</a></li>
+        <li><a href="${root}index.html#faq">Preguntas frecuentes</a></li>
       </ul>
     </div>
     <div>
@@ -129,12 +148,15 @@ ${SERVICIOS.map(([, t, h]) => `        <li><a href="${root}${h}">${t}</a></li>`)
 /* Páginas estáticas que llevan el menú y el pie pegados */
 const PAGINAS = {
   'index.html': { current: 'home', dark: true },
+  'metodologia-servicios.html': { current: 'metodologia-servicios', dark: true },
+  'metodologia-tiendas-en-linea.html': { current: 'metodologia-tiendas', dark: true },
+  'caso-real-retail.html': {},
   'Gestion de Google Ads.html': { current: 'google-ads', dark: true },
   'Gestion de Meta Ads.html': { current: 'meta-ads', dark: true },
   'Gestion de SEO.html': { current: 'seo', dark: true },
   'Gestion de Anuncios y SEO.html': { current: 'servicios', dark: true },
-  'Servicio de Diagnostico.html': { current: 'diagnostico', dark: true },
-  'Cronograma Diagnostico.html': { current: 'diagnostico', dark: true },
+  'Servicio de Diagnostico.html': { dark: true },
+  'Cronograma Diagnostico.html': { dark: true },
   'Respaldo y sustento.html': { current: 'nosotros' },
   'Aviso de Privacidad.html': {},
   'recursos/index.html': { root: '../', current: 'recursos' },

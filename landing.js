@@ -18,25 +18,27 @@
   /* ---------- Aparición ---------- */
   alEntrar(document.querySelectorAll('.reveal'), { threshold: 0.08, rootMargin: '0px 0px -6% 0px' }, function (el) { el.classList.add('in'); });
 
-  /* ---------- Pestañas del caso real ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-  function activar(tab, foco) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.classList.toggle('active', on);
-      t.setAttribute('aria-selected', String(on));
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).classList.toggle('active', on);
-    });
-    if (foco) tab.focus();
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { activar(t); });
-    t.addEventListener('keydown', function (e) {
-      var salto = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-      if (!salto) return;
-      e.preventDefault();
-      activar(tabs[(i + salto + tabs.length) % tabs.length], true);
+  /* ---------- Pestañas (cada grupo por separado) ---------- */
+  document.querySelectorAll('[role="tablist"]').forEach(function (lista) {
+    var tabs = Array.prototype.slice.call(lista.querySelectorAll('[role="tab"]'));
+    function activar(tab, foco) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).classList.toggle('active', on);
+      });
+      if (foco) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { activar(t); });
+      t.addEventListener('keydown', function (e) {
+        var salto = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!salto) return;
+        e.preventDefault();
+        activar(tabs[(i + salto + tabs.length) % tabs.length], true);
+      });
     });
   });
 
@@ -71,18 +73,18 @@
   }
   alEntrar(document.querySelectorAll('[data-target]'), { threshold: 0.6 }, contar);
 
-  /* ---------- La venta de $1,000 que se va en costos ---------- */
-  var stage = document.getElementById('mechStage');
-  if (stage) {
-    var VENTA = 1000;
-    var COSTOS = [450, 120, 85, 135, 250];
+  /* ---------- La venta que se va en costos ----------
+     data-venta: lo que se cobra. data-costos: los costos, en el orden de la lista. */
+  document.querySelectorAll('.mech-stage').forEach(function (stage) {
+    var VENTA = Number(stage.dataset.venta || 1000);
+    var COSTOS = (stage.dataset.costos || '450,120,85,135,250').split(',').map(Number);
     var segs = stage.querySelectorAll('.bar-roas .seg.cost');
     var rest = stage.querySelector('.bar-roas .seg.rest');
     var queda = stage.querySelector('.bar-roas-title .rem');
     var items = stage.querySelectorAll('.mech-costs li');
     var contrib = stage.querySelector('.mech-contrib');
     var veredicto = stage.querySelector('.mech-verdict');
-    var pesos = function (v) { return v < 0 ? '−$' + Math.abs(v) : '$' + v.toLocaleString('es-MX'); };
+    var pesos = function (v) { return v < 0 ? '−$' + Math.abs(v).toLocaleString('es-MX') : '$' + v.toLocaleString('es-MX'); };
     var paso = function (n) {
       var r = VENTA;
       COSTOS.forEach(function (c, i) {
@@ -102,7 +104,7 @@
       var n = 0;
       var t = setInterval(function () { paso(++n); if (n >= COSTOS.length) clearInterval(t); }, 650);
     });
-  }
+  });
 
   /* ---------- El camino: los pasos se encienden en orden ---------- */
   alEntrar(document.querySelectorAll('.path'), { threshold: 0.25 }, function (path) {

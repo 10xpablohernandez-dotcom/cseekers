@@ -207,6 +207,8 @@ html:has(dialog.help[open]) { overflow: hidden; }
 .cta-final p { color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 36px; font-size: 19px; line-height: 1.55; }
 .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .cta-final small { display: block; margin-top: 22px; font-size: 15px; color: rgba(255,255,255,0.78); }
+.cta-final .cta-nota { margin: 28px auto 0; font-size: 16px; }
+.cta-nota a { color: #fff; font-weight: 600; text-decoration-color: var(--green); text-underline-offset: 5px; }
 @media (max-width: 560px) { .cta-final { padding: 96px 0 220px; } .cta-row .btn { width: 100%; } }
 
 /* ---------- Portada de la sección ---------- */

@@ -75,7 +75,7 @@
 
 /* ---------- Pie de página ---------- */
 .site-footer { position: relative; z-index: 5; background: var(--black); color: rgba(255,255,255,0.72); padding: 72px 0 32px; border-top: 1px solid rgba(255,255,255,0.10); }
-.site-footer .footer-inner { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px 32px; }
+.site-footer .footer-inner { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 48px 32px; }
 .site-footer .footer-logo img { display: block; height: 37.5px; width: auto; }
 .site-footer .footer-tag { margin-top: 16px; max-width: 280px; font-size: 14px; line-height: 1.55; }
 .site-footer h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; line-height: 1.4; text-transform: uppercase; color: var(--text-dim-dark); margin-bottom: 14px; }

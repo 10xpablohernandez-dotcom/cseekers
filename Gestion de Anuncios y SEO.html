@@ -35,6 +35,7 @@
   <div class="nav-inner">
     <a href="index.html" class="logo" aria-label="CSeekers, inicio"><img class="logo-tinta" src="assets/cseekers-logo-black.png" alt="" width="86" height="38"><img class="logo-luz" src="assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
     <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
       <li class="has-sub is-current">
         <a href="index.html#servicios" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
         <ul class="subnav">
@@ -43,13 +44,17 @@
           <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
         </ul>
       </li>
-      <li><a href="index.html#metodo">Método</a></li>
-      <li><a href="Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
-      <li><a href="index.html#caso">Caso real</a></li>
-      <li><a href="recursos/index.html">Recursos</a></li>
+      <li class="has-sub">
+        <a href="index.html#como-vendes" aria-haspopup="true">Metodología <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <ul class="subnav">
+          <li><a href="metodologia-servicios.html">Para empresas de servicios</a></li>
+          <li><a href="metodologia-tiendas-en-linea.html">Para tiendas en línea</a></li>
+        </ul>
+      </li>
       <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
-      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="recursos/index.html">Recursos</a></li>
       <li><a href="blog/index.html">Blog</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
     </ul>
     <div class="nav-actions">
       <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -68,17 +73,18 @@
     </button>
   </div>
   <nav class="sheet-links" aria-label="Menú móvil">
+    <a href="index.html">Inicio</a>
     <a href="index.html#servicios">Servicios</a>
     <a href="Gestion%20de%20Google%20Ads.html" class="sub">Google Ads</a>
     <a href="Gestion%20de%20Meta%20Ads.html" class="sub">Meta Ads</a>
     <a href="Gestion%20de%20SEO.html" class="sub">SEO</a>
-    <a href="index.html#metodo">Método</a>
-    <a href="Servicio%20de%20Diagnostico.html">Diagnóstico</a>
-    <a href="index.html#caso">Caso real</a>
-    <a href="recursos/index.html">Recursos</a>
+    <a href="index.html#como-vendes">Metodología</a>
+    <a href="metodologia-servicios.html" class="sub">Para empresas de servicios</a>
+    <a href="metodologia-tiendas-en-linea.html" class="sub">Para tiendas en línea</a>
     <a href="Respaldo%20y%20sustento.html">Nosotros</a>
-    <a href="index.html#faq">FAQ</a>
+    <a href="recursos/index.html">Recursos</a>
     <a href="blog/index.html">Blog</a>
+    <a href="index.html#faq">FAQ</a>
   </nav>
   <div class="sheet-ctas">
     <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -104,7 +110,7 @@
       <div class="hero-meta">
         <div><span class="num" data-target="18" data-prefix="+">+18</span>marcas operadas</div>
         <div><span class="num" data-target="20" data-prefix="+$" data-suffix="M MRR">+$20M MRR</span>de experiencia acumulada</div>
-        <div><span class="num" data-target="10" data-prefix="ROAS &gt; ">ROAS &gt; 10</span>caso real verificado</div>
+        <div><span class="num" data-target="8" data-suffix=" años">8 años</span>operando pauta digital</div>
       </div>
     </div>
   </div>
@@ -150,18 +156,18 @@
       <h2 class="cs-split"><b>Escalamos por margen de contribución.</b> <span class="msoft">No por ROAS.</span></h2>
       <p>El ROAS te dice cuánto vendes por peso invertido. No te dice cuánto ganas. El margen de contribución sí: lo que queda de cada venta después de todos los costos variables. Es el único número que decide si escalar te hace crecer, o te quiebra más rápido.</p>
     </div>
-    <div class="mech-stage" id="mechStage">
+    <div class="mech-stage" data-venta="1000" data-costos="450,120,85,135,250">
       <ul class="mech-costs">
         <li><span>− Producto</span><em>$450</em></li>
         <li><span>− Envío</span><em>$120</em></li>
         <li><span>− Comisión</span><em>$85</em></li>
         <li><span>− Devoluciones</span><em>$135</em></li>
-        <li><span>− Pauta</span><em>$250</em></li>
+        <li><span>− Publicidad</span><em>$250</em></li>
       </ul>
       <div class="mech-bars">
         <div class="bar-block">
-          <div class="bar-title bar-roas-title"><span>La misma venta de $1,000 · "ROAS 4x"</span><span class="rem">QUEDA: $1,000</span></div>
-          <div class="mbar bar-roas">
+          <div class="bar-title bar-roas-title"><span>Una venta de $1,000 · "ROAS 4x"</span><span class="rem">QUEDA: $1,000</span></div>
+          <div class="mbar bar-roas" aria-hidden="true">
             <div class="seg cost" style="width: 45%;"></div>
             <div class="seg cost" style="width: 12%;"></div>
             <div class="seg cost" style="width: 8.5%;"></div>
@@ -171,13 +177,13 @@
           </div>
         </div>
         <div class="bar-block mech-contrib">
-          <div class="bar-title"><span>Contribución</span><span class="rem">LO QUE DE VERDAD QUEDA</span></div>
-          <div class="mbar bar-contrib">
-            <div class="seg seg-keep" style="width: 4%;"></div>
+          <div class="bar-title"><span>Lo que te queda</span><span class="rem neg">−$40</span></div>
+          <div class="mbar bar-contrib" aria-hidden="true">
+            <div class="seg seg-loss" style="width: 4%;"></div>
             <div class="seg seg-base" style="width: 96%;"></div>
           </div>
           <p class="mech-verdict">El ROAS mide ventas. La contribución mide la verdad.</p>
-          <p class="mech-note">Cifras ilustrativas de una venta típica de $1,000 MXN.</p>
+          <p class="mech-note">Cifras ilustrativas de una venta de $1,000 MXN.</p>
         </div>
       </div>
     </div>
@@ -305,100 +311,12 @@
   </div>
 </section>
 
-<!-- CASE STUDY -->
-<section class="case" id="caso">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">06 · Caso real</div>
-      <h2 class="cs-split">El mismo protocolo aplicado a una marca de <b>retail y moda</b> en México.</h2>
-      <p>Marca de retail y moda con presencia previa en otros mercados, cero experiencia en consumo digital mexicano y sin unit economics definidos al llegar a México.</p>
-    </div>
-
-    <div class="case-meta reveal">
-      <div><span>Punto de partida</span><strong>Antes del protocolo</strong></div>
-      <div><span>Ingreso mensual</span><strong>$18,000 MXN</strong></div>
-    </div>
-
-    <div class="reveal">
-      <div class="tabs" role="tablist" aria-label="Qué se hizo en cada frente">
-        <button class="tab active" type="button" role="tab" id="tab-ue" aria-controls="panel-ue" aria-selected="true"><span class="tab-num">/01</span>Unit Economics</button>
-        <button class="tab" type="button" role="tab" id="tab-mk" aria-controls="panel-mk" aria-selected="false" tabindex="-1"><span class="tab-num">/02</span>Marketing</button>
-        <button class="tab" type="button" role="tab" id="tab-st" aria-controls="panel-st" aria-selected="false" tabindex="-1"><span class="tab-num">/03</span>Tienda Online</button>
-      </div>
-      <div class="tab-panels">
-        <div class="tab-panel active" role="tabpanel" id="panel-ue" aria-labelledby="tab-ue" tabindex="0">
-          <h3>Mapeo total de margen real</h3>
-          <p>Reconstruimos la estructura de costos por SKU desde cero: fulfillment, devoluciones, comisiones y canal, para definir margen objetivo y CAC máximo defendible.</p>
-          <ul>
-            <li>Costeo unitario por SKU y categoría</li>
-            <li>Definición de margen objetivo y CAC máximo</li>
-            <li>Modelo de contribución por canal de adquisición</li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="panel-mk" aria-labelledby="tab-mk" tabindex="0">
-          <h3>Paid full-funnel agresivo</h3>
-          <p>Estrategia de adquisición orientada a contribución, no a ROAS de superficie. Creativos producidos y testeados con cadencia mensual.</p>
-          <ul>
-            <li>Meta + Google full-funnel con asignación dinámica</li>
-            <li>Creativos A/B testeados mensualmente</li>
-            <li>Lectura semanal de margen contribución por campaña</li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="panel-st" aria-labelledby="tab-st" tabindex="0">
-          <h3>Reestructura del flujo Shopify</h3>
-          <p>Auditoría completa del ecosistema y rediseño del flujo de compra para reducir fricción y devoluciones.</p>
-          <ul>
-            <li>Auditoría y reestructura del flujo de compra</li>
-            <li>Sistema de fulfillment estandarizado + BNPL</li>
-            <li>Protocolo de reducción de devoluciones</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="results-grid reveal">
-      <div class="result">
-        <span class="label">ROAS</span>
-        <div class="big green">&gt; 10</div>
-        <div class="unit">retorno por peso invertido</div>
-      </div>
-      <div class="result">
-        <span class="label">Pauta mensual</span>
-        <div class="big">$90–135K</div>
-        <div class="unit">presupuesto en ads</div>
-      </div>
-      <div class="result">
-        <span class="label">Promedio mensual</span>
-        <div class="big green" data-target="1.5" data-decimals="1" data-prefix="$" data-suffix="M">$1.5M</div>
-        <div class="unit">MXN ingresos</div>
-      </div>
-      <div class="result">
-        <span class="label">Devoluciones</span>
-        <div class="big">&lt; 5%</div>
-        <div class="unit">vs. industria</div>
-      </div>
-      <div class="result">
-        <span class="label">Transformación</span>
-        <div class="big"><span data-target="26">26</span> meses</div>
-        <div class="unit">de ejecución</div>
-      </div>
-    </div>
-
-    <div class="case-honesty reveal">26 meses de método. No magia. No promesa de campaña: su punto de partida.</div>
-
-    <div class="case-close reveal">
-      <p>Ese trabajo de 26 meses empieza siempre en el mismo lugar: <strong>la operación de pauta y SEO.</strong></p>
-      <a href="Agendar Sesion.html" class="btn lg">Empezar mi operación <span class="arrow">→</span></a>
-    </div>
-  </div>
-</section>
-
 <!-- PORTFOLIO -->
 <section class="portfolio" id="portafolio">
   <div class="container port-grid">
     <div>
     <div class="section-head reveal">
-      <div class="eyebrow">07 · Experiencia</div>
+      <div class="eyebrow">06 · Experiencia</div>
       <h2 class="cs-split">Trayectoria de operación: <b>+18 marcas, +$20 millones en ventas recurrentes</b></h2>
       <p>+$5 millones de pesos en presupuestos mensuales en performance acumulados.</p>
       <p class="agency-intro">Trayectoria y know-how adquirido en las agencias más top en performance marketing de México:</p>
@@ -422,7 +340,7 @@
 <section id="icp">
   <div class="container">
     <div class="section-head reveal">
-      <div class="eyebrow">08 · ¿Es para ti?</div>
+      <div class="eyebrow">07 · ¿Es para ti?</div>
       <h2 class="cs-split">Filtro claro. <b class="salto">Sin perder el tiempo.</b></h2>
     </div>
     <div class="icp-grid">
@@ -457,7 +375,7 @@
   <div class="container">
     <div class="resp-grid">
       <div class="resp-copy reveal">
-        <div class="eyebrow">09 · Quién opera tu diagnóstico</div>
+        <div class="eyebrow">08 · Quién opera tu diagnóstico</div>
         <h2 class="cs-split"><b>CSeekers opera bajo la dirección directa de Pablo Rivera.</b> No un equipo de juniors leyendo un dashboard.</h2>
         <p>Trafficker de planta y consultor independiente desde 2018. Diseña y ejecuta sistemas de adquisición digital para eCommerce y negocios B2B, con Google Ads, Meta Ads, Microsoft Ads, TikTok Ads y DSPs.</p>
         <p>Su criterio no se improvisó: se formó operando presupuesto real dentro de agencias y startups de alto rendimiento, donde el margen no perdonaba errores.</p>
@@ -519,7 +437,7 @@
 <section class="offer on-dark" id="inversion">
   <div class="container">
     <div class="section-head reveal">
-      <div class="eyebrow">10 · La inversión</div>
+      <div class="eyebrow">09 · La inversión</div>
       <h2 class="cs-split">Tu punto de entrada: <b class="accent">desde $8,900</b>.</h2>
       <p>No vendemos pauta genérica. Vendemos una operación de adquisición con el margen como brújula: elige el punto de entrada que tenga sentido para ti hoy.</p>
     </div>
@@ -632,7 +550,7 @@
 <section id="faq">
   <div class="container">
     <div class="section-head center reveal">
-      <div class="eyebrow">11 · Preguntas frecuentes</div>
+      <div class="eyebrow">10 · Preguntas frecuentes</div>
       <h2 class="cs-split">Lo que casi siempre <b>nos preguntan.</b></h2>
     </div>
 
@@ -694,7 +612,7 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="index.html" class="footer-logo" aria-label="CSeekers, inicio"><img src="assets/cseekers-logo-white.png" alt="" width="86" height="38" loading="lazy"></a>
-      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO optimizados al margen.</p>
+      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO medidos por lo que te queda.</p>
     </div>
     <div>
       <h2>Servicios</h2>
@@ -702,7 +620,14 @@
         <li><a href="Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
         <li><a href="Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
         <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
-        <li><a href="Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
+        <li><a href="Servicio%20de%20Diagnostico.html">Diagnóstico para tiendas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Metodología</h2>
+      <ul>
+        <li><a href="metodologia-servicios.html">Para empresas de servicios</a></li>
+        <li><a href="metodologia-tiendas-en-linea.html">Para tiendas en línea</a></li>
       </ul>
     </div>
     <div>
@@ -711,6 +636,7 @@
         <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
         <li><a href="recursos/index.html">Recursos</a></li>
         <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="index.html#faq">Preguntas frecuentes</a></li>
       </ul>
     </div>
     <div>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Metodología para tiendas en línea (eCommerce) · CSeekers</title>
+<meta name="description" content="Cómo hacemos crecer tiendas en línea por lo que les queda de cada venta: costos, proceso de compra, margen por producto y cómo nos comunicamos." />
+<link rel="canonical" href="https://www.cseekers.com/metodologia-tiendas-en-linea.html" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CSeekers" />
+<meta property="og:url" content="https://www.cseekers.com/metodologia-tiendas-en-linea.html" />
+<meta property="og:title" content="Metodología para tiendas en línea (eCommerce) · CSeekers" />
+<meta property="og:image" content="https://www.cseekers.com/assets/og-index.webp" />
+<meta property="og:description" content="Cómo hacemos crecer tiendas en línea por lo que les queda de cada venta: costos, proceso de compra, margen por producto y cómo nos comunicamos." />
+<meta property="og:locale" content="es_MX" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Metodología para tiendas en línea (eCommerce) · CSeekers" />
+<meta name="twitter:description" content="Cómo hacemos crecer tiendas en línea por lo que les queda de cada venta: costos, proceso de compra, margen por producto y cómo nos comunicamos." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Design System CSeekers: fuente única de tokens (color, tipo, espaciado) -->
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="nav.css" />
+<link rel="stylesheet" href="landing.css" />
+<link rel="stylesheet" href="metodologia.css" />
+<link rel="preload" as="image" href="assets/fondos/05-hangar.webp" fetchpriority="high" />
+</head>
+<body>
+
+<!-- MENU -->
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+<nav class="topnav topnav--oscuro" id="topnav" aria-label="Principal">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="CSeekers, inicio"><img class="logo-tinta" src="assets/cseekers-logo-black.png" alt="" width="86" height="38"><img class="logo-luz" src="assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li class="has-sub">
+        <a href="index.html#servicios" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <ul class="subnav">
+          <li><a href="Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+          <li><a href="Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+          <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
+        </ul>
+      </li>
+      <li class="has-sub is-current">
+        <a href="index.html#como-vendes" aria-haspopup="true">Metodología <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <ul class="subnav">
+          <li><a href="metodologia-servicios.html">Para empresas de servicios</a></li>
+          <li><a href="metodologia-tiendas-en-linea.html" aria-current="page">Para tiendas en línea</a></li>
+        </ul>
+      </li>
+      <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
+      <li><a href="recursos/index.html">Recursos</a></li>
+      <li><a href="blog/index.html">Blog</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileSheet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</nav>
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<aside class="mobile-sheet on-dark" id="mobileSheet" role="dialog" aria-modal="true" aria-label="Menú" aria-hidden="true">
+  <div class="sheet-head">
+    <a href="index.html" class="logo" aria-label="CSeekers, inicio"><img src="assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
+    <button class="sheet-close" id="sheetClose" type="button" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="sheet-links" aria-label="Menú móvil">
+    <a href="index.html">Inicio</a>
+    <a href="index.html#servicios">Servicios</a>
+    <a href="Gestion%20de%20Google%20Ads.html" class="sub">Google Ads</a>
+    <a href="Gestion%20de%20Meta%20Ads.html" class="sub">Meta Ads</a>
+    <a href="Gestion%20de%20SEO.html" class="sub">SEO</a>
+    <a href="index.html#como-vendes">Metodología</a>
+    <a href="metodologia-servicios.html" class="sub">Para empresas de servicios</a>
+    <a href="metodologia-tiendas-en-linea.html" class="sub" aria-current="page">Para tiendas en línea</a>
+    <a href="Respaldo%20y%20sustento.html">Nosotros</a>
+    <a href="recursos/index.html">Recursos</a>
+    <a href="blog/index.html">Blog</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+  <div class="sheet-ctas">
+    <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</aside>
+<!-- /MENU -->
+
+<main id="contenido" class="meto">
+<!-- PORTADA -->
+<header class="hero escena on-dark" id="top">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="eyebrow">METODOLOGÍA · TIENDAS EN LÍNEA</div>
+      <h1 class="cs-split">Vender más no sirve si <b>cada venta te deja menos</b>.</h1>
+      <p class="hero-sub">Así trabajamos con marcas que venden <strong>directo en su tienda en línea</strong>: primero calculamos cuánto deja cada producto y después invertimos en los que sostienen el negocio.</p>
+      <div class="btn-row">
+        <div class="cta-stack">
+          <a href="Agendar Sesion.html" class="btn lg cta">Agendar llamada de descubrimiento <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="m12 8 4 4-4 4"></path></svg></a>
+          <span class="btn-micro">30 min · sin costo · te contactamos en &lt;24h</span>
+        </div>
+        <a href="#numeros" class="btn lg outline">Ver cómo funciona</a>
+      </div>
+      <nav class="meto-indice" aria-label="En esta página"><ol><li><a href="#numeros">Los números</a></li><li><a href="#proceso">El proceso</a></li><li><a href="#optimizamos">Qué optimizamos</a></li><li><a href="#calculadora">Tu caso</a></li><li><a href="#comunicacion">Comunicación</a></li><li><a href="#precios">Precios</a></li></ol></nav>
+    </div>
+  </div>
+  <div class="escena-media" aria-hidden="true"><img src="assets/fondos/05-hangar.webp" alt="" width="1200" height="1600" fetchpriority="high" /></div>
+</header>
+
+<!-- PROBLEMA -->
+<section id="problema">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">01 · El problema</div>
+      <h2 class="cs-split">Las ventas suben. <b class="salto">Tu ganancia no.</b></h2>
+      <p>Un reporte puede presumir ventas todos los meses. Lo que tu negocio necesita saber es cuánto quedó después de pagar todo.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal">
+        <span class="idx">01</span>
+        <h3>El reporte suma ventas, pero no resta producto, envío, comisiones ni devoluciones.</h3>
+      </div>
+      <div class="pain-card reveal d1">
+        <span class="idx">02</span>
+        <h3>Se anuncian por igual los productos que dejan dinero y los que no.</h3>
+      </div>
+      <div class="pain-card reveal d2">
+        <span class="idx">03</span>
+        <h3>Los descuentos suben las ventas del mes y se comen lo que quedaba.</h3>
+      </div>
+    </div>
+    <div class="closer reveal">La meta no es vender más. <span class="green">Es que te quede más.</span></div>
+  </div>
+</section>
+
+<!-- LOS NÚMEROS -->
+<section class="mech on-dark" id="numeros">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">02 · Los números</div>
+      <h2 class="cs-split">De una venta de $1,000, <b class="salto">¿cuánto te queda?</b></h2>
+      <p>El <strong>ROAS</strong> te dice cuánto vendes por cada peso en anuncios. Con un ROAS de 4, este reporte se ve bien. Pero falta restar los costos: lo que sobra se llama <strong>margen de contribución</strong>.</p>
+    </div>
+    <div class="mech-stage" data-venta="1000" data-costos="450,120,85,135,250">
+      <ul class="mech-costs">
+        <li><span>− Producto</span><em>$450</em></li>
+        <li><span>− Envío</span><em>$120</em></li>
+        <li><span>− Comisión</span><em>$85</em></li>
+        <li><span>− Devoluciones</span><em>$135</em></li>
+        <li><span>− Publicidad</span><em>$250</em></li>
+      </ul>
+      <div class="mech-bars">
+        <div class="bar-block">
+          <div class="bar-title bar-roas-title"><span>Una venta de $1,000 · "ROAS 4x"</span><span class="rem">QUEDA: $1,000</span></div>
+          <div class="mbar bar-roas" aria-hidden="true">
+            <div class="seg cost" style="width: 45%;"></div>
+            <div class="seg cost" style="width: 12%;"></div>
+            <div class="seg cost" style="width: 8.5%;"></div>
+            <div class="seg cost" style="width: 13.5%;"></div>
+            <div class="seg cost" style="width: 25%;"></div>
+            <div class="seg rest" style="width: 4%;"></div>
+          </div>
+        </div>
+        <div class="bar-block mech-contrib">
+          <div class="bar-title"><span>Lo que te queda</span><span class="rem neg">−$40</span></div>
+          <div class="mbar bar-contrib" aria-hidden="true">
+            <div class="seg seg-loss" style="width: 4%;"></div>
+            <div class="seg seg-base" style="width: 96%;"></div>
+          </div>
+          <p class="mech-verdict">El reporte dice que vendiste $1,000. Tu negocio perdió $40.</p>
+          <p class="mech-note">Cifras ilustrativas de una venta de $1,000 MXN.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EL PROCESO -->
+<section class="proceso" id="proceso">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">03 · El proceso</div>
+      <h2 class="cs-split">De una visita a un cliente que regresa <b class="salto">hay cuatro pasos.</b></h2>
+      <p>Hay dos formas de vender más: que lleguen más visitas, o que más visitas compren y regresen. Trabajamos en las dos.</p>
+    </div>
+    <div class="esc" role="group" aria-label="Elige un escenario">
+      <button type="button" aria-pressed="true" data-n="10000,600,200,40" data-lee="De 10,000 visitas salen 200 compras, y 40 clientes regresan.">Hoy</button>
+      <button type="button" aria-pressed="false" data-n="20000,1200,400,80" data-lee="Con 20,000 visitas salen 400 compras, siempre que las nuevas visitas tengan la misma intención.">El doble de visitas</button>
+      <button type="button" aria-pressed="false" data-n="10000,800,300,90" data-lee="Con las mismas 10,000 visitas salen 300 compras, sin gastar más en anuncios.">Mejor tienda y seguimiento</button>
+      <button type="button" aria-pressed="false" data-n="20000,1600,600,180" data-lee="Más visitas y mejor tienda: de 200 a 600 compras.">Las dos cosas</button>
+    </div>
+    <ol class="pasos">
+      <li class="paso">
+        <div class="paso-barra" aria-hidden="true"><i></i></div>
+        <span class="n">10,000</span>
+        <h3>Visita</h3>
+        <p>Alguien entra a tu tienda desde un anuncio o una búsqueda.</p>
+      </li>
+      <li class="paso">
+        <div class="paso-barra" aria-hidden="true"><i></i></div>
+        <span class="n">600</span>
+        <h3>Carrito</h3>
+        <p>Encontró lo que quería. Aquí ayudan las fichas claras y un envío sin sorpresas.</p>
+      </li>
+      <li class="paso">
+        <div class="paso-barra" aria-hidden="true"><i></i></div>
+        <span class="n">200</span>
+        <h3>Compra</h3>
+        <p>Pagó. Recuperamos a quien dejó el carrito a medias.</p>
+      </li>
+      <li class="paso">
+        <div class="paso-barra" aria-hidden="true"><i></i></div>
+        <span class="n">40</span>
+        <h3>Recompra</h3>
+        <p>Volvió a comprar. Esta venta casi siempre cuesta menos que la primera.</p>
+      </li>
+    </ol>
+    <p class="proceso-lee" aria-live="polite">De 10,000 visitas salen 200 compras, y 40 clientes regresan.</p>
+    <p class="nota">Cifras ilustrativas de un mes, no una promesa de resultados. Cada barra compara ese paso entre los cuatro escenarios.</p>
+  </div>
+</section>
+
+<!-- QUÉ OPTIMIZAMOS -->
+<section id="optimizamos">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">04 · Qué optimizamos</div>
+      <h2 class="cs-split">Invertimos más <b class="salto">en lo que más te deja.</b></h2>
+      <p>No todos los productos merecen el mismo presupuesto. Los anuncios deben saber cuáles sostienen el negocio.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+        <span class="num">01</span>
+        <h3>Margen por producto</h3>
+        <p>Calculamos cuánto deja cada producto o categoría y le damos más presupuesto a los que sí dejan.</p>
+      </div>
+      <div class="pillar reveal d1">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"/></svg></div>
+        <span class="num">02</span>
+        <h3>Medición verificada</h3>
+        <p>Revisamos que cada venta se cuente una sola vez y que Google y Meta reciban datos correctos.</p>
+      </div>
+      <div class="pillar reveal d2">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div>
+        <span class="num">03</span>
+        <h3>Carritos y recompra</h3>
+        <p>Volvemos a aparecer frente a quien dejó su carrito y frente a quien ya te compró.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULADORA -->
+<section class="calcula" id="calculadora">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">05 · Tu caso</div>
+      <h2 class="cs-split">¿Cuánto puedes pagar <b>por una venta?</b></h2>
+      <p>Hagamos la cuenta con tu tienda. Usa el promedio de tus pedidos.</p>
+    </div>
+    <form class="cuenta" id="cuenta" data-tipo="tiendas" novalidate>
+      <div class="cuenta-datos">
+        <div class="cuenta-grupo">
+          <h3>Una venta promedio</h3>
+          <div class="campos">
+            <div class="campo"><label for="cPrecio">Lo que paga el cliente</label><div class="in"><span aria-hidden="true">$</span><input id="cPrecio" type="number" min="0" step="any" inputmode="decimal" value="1000"></div></div>
+            <div class="campo"><label for="cProducto">Costo del producto</label><div class="in"><span aria-hidden="true">$</span><input id="cProducto" type="number" min="0" step="any" inputmode="decimal" value="450"></div></div>
+            <div class="campo"><label for="cEnvio">Envío</label><div class="in"><span aria-hidden="true">$</span><input id="cEnvio" type="number" min="0" step="any" inputmode="decimal" value="120"></div></div>
+            <div class="campo"><label for="cComision">Comisión de pago</label><div class="in"><span aria-hidden="true">$</span><input id="cComision" type="number" min="0" step="any" inputmode="decimal" value="85"></div></div>
+            <div class="campo"><label for="cDevol">Devoluciones</label><div class="in"><span aria-hidden="true">$</span><input id="cDevol" type="number" min="0" step="any" inputmode="decimal" value="135"></div></div>
+            <div class="campo"><label for="cPublicidad">Publicidad por venta, hoy</label><div class="in"><span aria-hidden="true">$</span><input id="cPublicidad" type="number" min="0" step="any" inputmode="decimal" value="250"></div></div>
+          </div>
+        </div>
+        <div class="cuenta-grupo">
+          <h3>Tu meta</h3>
+          <div class="campos">
+            <div class="campo"><label for="cQueda">Lo que quieres que te quede</label><div class="in"><span aria-hidden="true">$</span><input id="cQueda" type="number" min="0" step="any" inputmode="decimal" value="60"></div></div>
+            <div class="campo"><label for="cVentas">Ventas al mes</label><div class="in"><input id="cVentas" type="number" min="0" step="any" inputmode="decimal" value="200"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="cuenta-res" aria-live="polite">
+        <div class="mayor"><span class="k">Máximo de publicidad por venta</span><span class="v" id="rMax">$150</span></div>
+        <div class="fila"><span class="k">Hoy te queda por venta</span><span class="v" id="rHoy">−$40</span></div>
+        <div class="fila"><span class="k">ROAS mínimo que necesitas</span><span class="v" id="rRoas">6.7</span></div>
+        <div class="fila"><span class="k">Inversión máxima al mes</span><span class="v" id="rPresupuesto">$30,000</span></div>
+        <p class="cuenta-lee" id="rLee"></p>
+      </div>
+    </form>
+    <p class="nota">Los números que ves son de ejemplo: cámbialos por los tuyos. No se guardan ni se envían. El máximo incluye todo lo que gastas en conseguir la venta: anuncios y gestión.</p>
+  </div>
+</section>
+
+<!-- COMUNICACIÓN -->
+<section id="comunicacion">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">06 · Comunicación</div>
+      <h2 class="cs-split">Sabes qué hacemos, <b class="salto">qué pasó y qué sigue.</b></h2>
+    </div>
+    <div class="ritmo reveal">
+      <div><h3>Cada semana</h3><p>Revisamos campañas, productos y búsquedas. Corregimos sin esperar al reporte.</p></div>
+      <div><h3>Cada mes</h3><p>Recibes un reporte de cuánto vendiste y cuánto te quedó. Lo vemos juntos en una sesión.</p></div>
+      <div><h3>Siempre</h3><p>Hablas directo con quien opera tu cuenta. Tus cuentas, tus datos y tus audiencias son tuyos.</p></div>
+    </div>
+    <div class="decide reveal">
+      <div><h3>Nosotros decidimos</h3><ul><li>Cómo se arman campañas y anuncios</li><li>Qué se prueba y qué se apaga</li><li>Que la medición sea correcta</li></ul></div>
+      <div><h3>Tú decides</h3><ul><li>Tus precios y promociones</li><li>Cuánto inviertes al mes</li><li>Tu inventario y tus envíos</li></ul></div>
+      <div><h3>Lo decidimos juntos</h3><ul><li>Cuándo subir el presupuesto</li><li>Qué productos impulsar</li><li>Qué mejorar en la tienda</li></ul></div>
+    </div>
+    <p class="pedimos reveal"><strong>Qué necesitamos de ti:</strong> tus costos por producto y acceso de lectura a tu tienda. Sin los costos, solo podríamos decirte cuánto vendes, no cuánto ganas.</p>
+  </div>
+</section>
+
+<!-- CÓMO EMPEZAMOS -->
+<section class="path" id="empezar">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">07 · Cómo empezamos</div>
+      <h2 class="cs-split">Un paso a la vez. <b class="salto">Cada paso se mide.</b></h2>
+    </div>
+    <div class="path-line" aria-hidden="true"></div>
+    <div class="path-grid">
+      <div class="path-node reveal">
+        <div class="dot">01</div>
+        <span class="ptag">Llamada de 30 min</span>
+        <h3>Entender tu tienda</h3>
+        <p>Vemos qué vendes, cuánto te cuesta cada pedido y de dónde llegan tus clientes. Sin costo, sin pitch.</p>
+      </div>
+      <div class="path-node reveal d1">
+        <div class="dot">02</div>
+        <span class="ptag">Primeras 2 semanas</span>
+        <h3>Instalar la medición</h3>
+        <p>Definimos cuánto puedes pagar por una venta y dejamos los datos verificados.</p>
+      </div>
+      <div class="path-node reveal d2">
+        <div class="dot">03</div>
+        <span class="ptag">Mes con mes</span>
+        <h3>Operar y crecer</h3>
+        <p>Invertimos más en los productos que dejan dinero y menos en los que solo suman ventas.</p>
+      </div>
+    </div>
+    <div class="entry-banner on-dark reveal">
+      <p><strong>¿Tu tienda está en Shopify? Puedes empezar por el Diagnóstico ACOS.</strong> En 10 días hábiles sabes cuánto te deja cada producto, dónde pierdes dinero y si estás listo para crecer. $14,900 + IVA, sin mensualidad.</p>
+      <a href="Servicio de Diagnostico.html" class="btn">Conocer el diagnóstico <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="services" id="precios">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">08 · Precios</div>
+      <h2 class="cs-split">Tres canales. <b class="salto">Empieza por el que más te sirva.</b></h2>
+      <p>El presupuesto de anuncios se paga aparte, directo a la plataforma. Los planes tienen un mínimo de 3 meses.</p>
+    </div>
+    <div class="service-grid">
+      <div class="svc-wrap reveal">
+        <a class="service-card" href="Gestion de Google Ads.html">
+          <h3>Google Ads</h3>
+          <p class="svc-lead">Para quien ya busca lo que vendes.</p>
+          <p class="svc-desc">Search, Shopping y Performance Max, con tu catálogo y el margen de cada producto.</p>
+          <span class="svc-foot"><span class="svc-price">$9,000 + IVA / mes</span><span class="svc-link">Ver servicio <span class="arrow" aria-hidden="true">→</span></span></span>
+        </a>
+      </div>
+      <div class="svc-wrap reveal d1">
+        <a class="service-card" href="Gestion de Meta Ads.html">
+          <h3>Meta Ads</h3>
+          <p class="svc-lead">Para quien aún no te conoce.</p>
+          <p class="svc-desc">Catálogo, Advantage+ y pruebas de anuncios, con remarketing a carritos y clientes.</p>
+          <span class="svc-foot"><span class="svc-price">$9,000 + IVA / mes</span><span class="svc-link">Ver servicio <span class="arrow" aria-hidden="true">→</span></span></span>
+        </a>
+      </div>
+      <div class="svc-wrap reveal d2">
+        <a class="service-card" href="Gestion de SEO.html">
+          <h3>SEO</h3>
+          <p class="svc-lead">Para que te encuentren sin pagar cada clic.</p>
+          <p class="svc-desc">Fichas de producto, Merchant Center, contenido con intención de compra y SEO para inteligencia artificial.</p>
+          <span class="svc-foot"><span class="svc-price">$5,000 + IVA / mes</span><span class="svc-link">Ver servicio <span class="arrow" aria-hidden="true">→</span></span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="closing on-dark" id="final">
+  <div class="container">
+    <div class="eyebrow reveal">Siguiente paso</div>
+    <h2 class="cs-split reveal d1">Hablemos de <b>lo que te queda</b>.</h2>
+    <p class="reveal d2">En 30 minutos hacemos esta misma cuenta con tu tienda y te decimos por dónde empezar. Sin costo, sin pitch.</p>
+    <div class="cta-wrap reveal d3">
+      <div class="cta-stack">
+          <a href="Agendar Sesion.html" class="btn lg cta">Agendar llamada de descubrimiento <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="m12 8 4 4-4 4"></path></svg></a>
+          <span class="btn-micro">30 min · sin costo · te contactamos en &lt;24h</span>
+        </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- PIE -->
+<footer class="site-footer on-dark">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo" aria-label="CSeekers, inicio"><img src="assets/cseekers-logo-white.png" alt="" width="86" height="38" loading="lazy"></a>
+      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO medidos por lo que te queda.</p>
+    </div>
+    <div>
+      <h2>Servicios</h2>
+      <ul>
+        <li><a href="Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+        <li><a href="Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+        <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
+        <li><a href="Servicio%20de%20Diagnostico.html">Diagnóstico para tiendas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Metodología</h2>
+      <ul>
+        <li><a href="metodologia-servicios.html">Para empresas de servicios</a></li>
+        <li><a href="metodologia-tiendas-en-linea.html">Para tiendas en línea</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>CSeekers</h2>
+      <ul>
+        <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
+        <li><a href="recursos/index.html">Recursos</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="Agendar%20Sesion.html">Agendar sesión</a></li>
+        <li><a href="https://wa.me/525583939495" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-copy"><span>© 2026 Consistency Seekers. Todos los derechos reservados.</span><a href="Aviso%20de%20Privacidad.html">Aviso de privacidad</a></div>
+</footer>
+<!-- /PIE -->
+
+<script src="nav.js"></script>
+<script src="landing.js"></script>
+<script src="metodologia.js"></script>
+</body>
+</html>

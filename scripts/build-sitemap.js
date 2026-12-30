@@ -26,6 +26,7 @@ const OUT = path.join(ROOT, 'sitemap.xml');
 function priorityFor(rel) {
   if (rel === 'index.html') return '1.0';
   if (/^Gestion de /.test(rel)) return '0.9';
+  if (/^metodologia-/.test(rel)) return '0.9';
   if (/^Servicio de Diagnostico/.test(rel)) return '0.9';
   if (rel === 'blog/index.html' || rel === 'recursos/index.html') return '0.8';
   if (rel.startsWith('recursos/')) return '0.7';
