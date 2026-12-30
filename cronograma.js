@@ -1,83 +1,42 @@
-/* CSeekers — Cronograma del Diagnóstico · JS de página
-   (home-acos.js ya maneja nav, sheet, reveals, count-ups y FAQ) */
+/* CSeekers · Cronograma del Diagnóstico: animaciones propias de la página.
+   Menú, aparición, contadores y preguntas viven en nav.js y landing.js */
 (function () {
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Elementos con clase .in al entrar (tachados, glow) */
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.4 });
-  document.querySelectorAll('.strike16, .glow10, .credit').forEach(el => io.observe(el));
+  function alEntrar(els, umbral, fn) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); fn(e.target); } });
+    }, { threshold: umbral });
+    els.forEach(function (el) { io.observe(el); });
+  }
 
-  /* Timeline: línea que se dibuja con el scroll + nodos que se encienden */
-  const tl = document.querySelector('.tl-wrap');
-  const fill = document.querySelector('.tl-fill');
+  /* Tachado de "16 semanas" */
+  alEntrar(document.querySelectorAll('.strike16'), 0.4, function (el) { el.classList.add('in'); });
+
+  /* Línea del día 0 al 10: avanza con el scroll y enciende cada día */
+  var tl = document.querySelector('.tl-wrap');
+  var fill = document.querySelector('.tl-fill');
   if (tl && fill) {
-    const update = () => {
-      const r = tl.getBoundingClientRect();
-      const anchor = window.innerHeight * 0.62;
-      const p = Math.min(1, Math.max(0, (anchor - r.top) / r.height));
-      fill.style.height = (p * 100) + '%';
-    };
-    if (reduced) { fill.style.height = '100%'; }
-    else { window.addEventListener('scroll', update, { passive: true }); update(); }
-
-    const ioTl = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('lit'); ioTl.unobserve(e.target); } });
-    }, { threshold: 0.45 });
-    document.querySelectorAll('.tl-item').forEach(item => {
-      if (reduced) item.classList.add('lit'); else ioTl.observe(item);
-    });
-  }
-
-  /* Condiciones de Ads Engine: typing en secuencia */
-  const conds = document.querySelectorAll('.cond-line');
-  if (conds.length) {
-    if (reduced) {
-      conds.forEach(c => { c.querySelector('.txt').textContent = c.dataset.text; c.classList.add('done'); });
-    } else {
-      const ioC = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (!e.isIntersecting) return;
-          ioC.unobserve(e.target.parentElement ? e.target : e.target);
-          conds.forEach(c => ioC.unobserve(c));
-          let idx = 0;
-          function typeLine() {
-            if (idx >= conds.length) return;
-            const line = conds[idx];
-            const text = line.dataset.text;
-            const target = line.querySelector('.txt');
-            let i = 0;
-            const step = Math.max(12, 900 / text.length);
-            const t = setInterval(() => {
-              target.textContent = text.slice(0, ++i);
-              if (i >= text.length) { clearInterval(t); line.classList.add('done'); idx++; typeLine(); }
-            }, step);
-          }
-          typeLine();
-        });
-      }, { threshold: 0.6 });
-      ioC.observe(conds[0]);
+    if (reduced) fill.style.height = '100%';
+    else {
+      var avanzar = function () {
+        var r = tl.getBoundingClientRect();
+        var p = Math.min(1, Math.max(0, (window.innerHeight * 0.62 - r.top) / r.height));
+        fill.style.height = (p * 100) + '%';
+      };
+      window.addEventListener('scroll', avanzar, { passive: true });
+      avanzar();
     }
+    alEntrar(document.querySelectorAll('.tl-item'), reduced ? 0 : 0.35, function (el) { el.classList.add('lit'); });
   }
 
-  /* Círculos de tiempo (45/20/60 min sobre base 60) */
-  const rings = document.querySelectorAll('.ring-fill');
-  if (rings.length) {
-    const ioR = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        ioR.unobserve(e.target);
-        const c = 2 * Math.PI * 26; /* r=26 */
-        const frac = Math.min(1, parseFloat(e.target.dataset.mins) / 60);
-        e.target.style.strokeDashoffset = c * (1 - frac);
-      });
-    }, { threshold: 0.6 });
-    rings.forEach(r => {
-      const c = 2 * Math.PI * 26;
-      r.style.strokeDasharray = c;
-      r.style.strokeDashoffset = reduced ? c * (1 - Math.min(1, parseFloat(r.dataset.mins) / 60)) : c;
-      if (!reduced) ioR.observe(r);
-    });
-  }
+  /* Relojes de 45, 20 y 60 minutos sobre una hora */
+  var C = 2 * Math.PI * 26; /* r = 26 */
+  var rings = document.querySelectorAll('.ring-fill');
+  function lleno(r) { return C * (1 - Math.min(1, parseFloat(r.dataset.mins) / 60)); }
+  rings.forEach(function (r) {
+    r.style.strokeDasharray = C;
+    r.style.strokeDashoffset = reduced ? lleno(r) : C;
+  });
+  if (!reduced) alEntrar(rings, 0.5, function (r) { r.style.strokeDashoffset = lleno(r); });
 })();

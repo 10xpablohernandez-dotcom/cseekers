@@ -1,36 +1,62 @@
-/* CSeekers — Color system
-   Marca de alto contraste: verde neón sobre negro/blanco.
-   El verde es señal, no decoración: úsalo para acentos, CTAs,
-   datos clave y estados activos — nunca como relleno de fondo. */
+/* CSeekers · Color (sistema de diseño v2.2)
+   Alto contraste: verde neón sobre negro y blanco. El verde es señal:
+   acción, dato clave o estado activo. La dosis se elige por pieza.
+   Texto verde sobre claro: SIEMPRE --green-ink. --green-deep es solo trazo,
+   barra o punto. --green-lime nunca va en texto ni en botones. */
 
 :root {
-  /* ---- Base palette ---- */
-  --green:        #39FF14;          /* verde neón — color de marca */
-  --green-deep:   #1ed600;          /* verde "tinta": texto verde sobre blanco */
-  --green-soft:   rgba(57,255,20,0.18); /* veladuras, halos, hovers */
-  --green-haze:   rgba(57,255,20,0.12); /* fondos de chip/badge muy sutiles */
-  --green-leaf:   #b6e9a4;          /* verde apagado del logo (dots inactivos) */
+  /* ---- Paleta base ---- */
+  --green:        #39ff14;
+  --green-deep:   #1ed600;                /* trazos, barras y puntos sobre claro */
+  --green-ink:    #05790d;                /* texto verde sobre claro (5.5:1) */
+  --green-soft:   rgba(57,255,20,0.18);
+  --green-haze:   rgba(57,255,20,0.12);
+  --green-leaf:   #b6e9a4;
 
-  --black:        #0a0a0a;          /* negro de marca (fondos oscuros, tinta) */
-  --ink:          #111111;          /* tinta de texto principal */
-  --gray:         #555555;          /* texto secundario / leads */
-  --gray-2:       #888888;          /* texto terciario / etiquetas mono */
-  --gray-line:    #eaeaea;          /* bordes, divisores, hairlines */
-  --bg:           #ffffff;          /* lienzo */
-  --surface-2:    #fafafa;          /* superficie elevada sutil / paneles */
+  /* ---- Espectro: de la sombra al papel ---- */
+  --green-abyss:  #03130c;
+  --green-forest: #062e1d;
+  --green-pine:   #085027;
+  --green-lime:   #c1ff2d;
+  --green-mint:   #c7f8cf;
+  --green-ice:    #f4fdf2;
 
-  --danger:       #ff5a5a;          /* negativos: "×", restas, fugas */
+  --black:        #0a0a0a;
+  --ink:          #111111;
+  --gray:         #555555;
+  --gray-2:       #888888;                /* solo decorativo: no pasa 4.5:1 en texto chico */
+  --gray-line:    #eaeaea;
+  --bg:           #ffffff;
+  --surface-2:    #fafafa;
+  --bone:         #f1efe8;
+  --bone-line:    #e2dfd4;
 
-  /* ---- Semantic aliases ---- */
-  --accent:           var(--green);
-  --accent-ink:       var(--green-deep);
+  --danger:       #ff5a5a;                /* sobre oscuro */
+  --danger-ink:   #c62828;                /* texto rojo chico sobre claro */
+
+  /* ---- Texto atenuado que sí pasa contraste ---- */
+  --text-dim-dark:  #8f9a93;              /* sobre negro */
+  --text-dim-light: #6b736e;              /* sobre blanco */
+
+  /* ---- Líneas ---- */
+  --line-neon:    rgba(57,255,20,0.55);
+  --line-white:   rgba(255,255,255,0.22);
+  --line-ink:     rgba(10,10,10,0.14);
+
+  /* ---- Semánticos ---- */
+  --color-action:     var(--green);       /* solo para lo que se puede tocar */
+  --color-action-ink: var(--green-ink);
+  --color-accent:     var(--green);
+  --color-accent-ink: var(--green-ink);
+  --accent:           var(--color-accent);
+  --accent-ink:       var(--color-accent-ink);
   --accent-soft:      var(--green-soft);
 
   --text-strong:      var(--black);
   --text-body:        var(--gray);
-  --text-muted:       var(--gray-2);
-  --text-on-accent:   var(--black);   /* texto sobre verde → siempre negro */
-  --text-on-dark:     #f4f4f4;        /* texto sobre negro */
+  --text-muted:       var(--text-dim-light);
+  --text-on-accent:   var(--black);
+  --text-on-dark:     #f4f4f4;
 
   --surface:          var(--bg);
   --surface-raised:   var(--surface-2);
@@ -39,6 +65,9 @@
   --border:           var(--gray-line);
   --border-strong:    var(--black);
   --border-on-dark:   rgba(255,255,255,0.10);
+
+  --link:             var(--color-action-ink);
+  --link-hover:       var(--black);
 
   --selection-bg:     var(--green);
   --selection-fg:     var(--black);

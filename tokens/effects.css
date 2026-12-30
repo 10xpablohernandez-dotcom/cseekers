@@ -1,0 +1,29 @@
+/* CSeekers · Luz (sistema de diseño v2.2)
+   La luz es lo que el negocio produce. Una sola protagonista por pieza y
+   el texto siempre en la zona de sombra, nunca sobre el haz. */
+
+:root {
+  /* Panel vivo: la luz sube desde abajo */
+  --grad-panel:
+    radial-gradient(115% 46% at 50% 106%, #39ff14 0%, #1ed600 24%, rgba(8,80,39,.80) 52%, transparent 78%),
+    radial-gradient(90% 50% at 90% 0%, rgba(8,80,39,.55), transparent 70%),
+    #0b0f0d;
+  --grad-panel-light:
+    radial-gradient(115% 46% at 50% 108%, rgba(57,255,20,.75) 0%, rgba(57,255,20,.28) 40%, transparent 78%),
+    #ffffff;
+
+  /* Tarjetas de etapa: la luz crece de una a la siguiente */
+  --grad-inner-1: radial-gradient(120% 90% at 100% 0%, rgba(8,80,39,.95), rgba(6,46,29,.55) 45%, transparent 75%), #0b0f0d;
+  --grad-inner-2: radial-gradient(120% 95% at 100% 0%, rgba(30,214,0,.70), rgba(8,80,39,.75) 42%, transparent 80%), #0b0f0d;
+  --grad-inner-3: radial-gradient(125% 100% at 100% 0%, #c1ff2d 0%, #39ff14 22%, rgba(8,80,39,.9) 58%, transparent 90%), #0b0f0d;
+
+  /* Cierre de página: horizonte de luz */
+  --grad-horizonte:
+    radial-gradient(75% 38% at 50% 108%, #39ff14 0%, #1ed600 22%, rgba(8,80,39,.85) 54%, transparent 82%),
+    #0a0a0a;
+
+  /* Íconos Lucide como máscara (toman el color del texto) */
+  --ico-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  --ico-x: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+  --ico-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}

@@ -24,6 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../nav.css" />
 <link rel="stylesheet" href="blog.css" />
 <script type="application/ld+json">
 {
@@ -133,21 +134,62 @@
 </script>
 </head>
 <body class="blog-body blog">
-<a href="#contenido" class="blog-skip">Saltar al contenido</a>
-
-<nav class="blog-nav">
-  <div class="blog-nav-inner">
-    <a href="../index.html" aria-label="CSeekers inicio"><img src="../assets/cseekers-logo-black.png" alt="CSeekers" /></a>
-    <div class="blog-nav-links">
-      <a href="../Gestion%20de%20Google%20Ads.html">Google Ads</a>
-      <a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a>
-      <a href="../Gestion%20de%20SEO.html">SEO</a>
-      <a href="../Servicio%20de%20Diagnostico.html">Diagnostico</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Agendar%20Sesion.html" class="blog-nav-cta">Agendar llamada</a>
+<!-- MENU -->
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+<nav class="topnav" id="topnav" aria-label="Principal">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo" aria-label="CSeekers, inicio"><img class="logo-tinta" src="../assets/cseekers-logo-black.png" alt="" width="86" height="38"><img class="logo-luz" src="../assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
+    <ul class="nav-links">
+      <li class="has-sub">
+        <a href="../index.html#servicios" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <ul class="subnav">
+          <li><a href="../Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+          <li><a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+          <li><a href="../Gestion%20de%20SEO.html">SEO</a></li>
+        </ul>
+      </li>
+      <li><a href="../index.html#metodo">Método</a></li>
+      <li><a href="../Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
+      <li><a href="../index.html#caso">Caso real</a></li>
+      <li><a href="../recursos/index.html">Recursos</a></li>
+      <li><a href="../Respaldo%20y%20sustento.html">Nosotros</a></li>
+      <li><a href="../index.html#faq">FAQ</a></li>
+      <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="../Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileSheet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
   </div>
 </nav>
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<aside class="mobile-sheet on-dark" id="mobileSheet" role="dialog" aria-modal="true" aria-label="Menú" aria-hidden="true">
+  <div class="sheet-head">
+    <a href="../index.html" class="logo" aria-label="CSeekers, inicio"><img src="../assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
+    <button class="sheet-close" id="sheetClose" type="button" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="sheet-links" aria-label="Menú móvil">
+    <a href="../index.html#servicios">Servicios</a>
+    <a href="../Gestion%20de%20Google%20Ads.html" class="sub">Google Ads</a>
+    <a href="../Gestion%20de%20Meta%20Ads.html" class="sub">Meta Ads</a>
+    <a href="../Gestion%20de%20SEO.html" class="sub">SEO</a>
+    <a href="../index.html#metodo">Método</a>
+    <a href="../Servicio%20de%20Diagnostico.html">Diagnóstico</a>
+    <a href="../index.html#caso">Caso real</a>
+    <a href="../recursos/index.html">Recursos</a>
+    <a href="../Respaldo%20y%20sustento.html">Nosotros</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../blog/index.html" aria-current="page">Blog</a>
+  </nav>
+  <div class="sheet-ctas">
+    <a href="../Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</aside>
+<!-- /MENU -->
 
 <main id="contenido" class="blog-wrap">
   <nav class="blog-crumbs" aria-label="Ruta de navegacion">
@@ -335,10 +377,10 @@
         </details>
       </div>
 
-      <div class="post-cta">
+      <div class="post-cta on-dark">
         <h2>¿Tu cuenta manda eventos desde servidor o solo desde el navegador?</h2>
         <p>En 30 minutos revisamos tu configuración de eventos, la deduplicación y la calidad de coincidencia, y te decimos cuánta señal estás perdiendo. Sin costo.</p>
-        <a class="btn-cta" href="../Agendar%20Sesion.html">Agendar llamada de descubrimiento</a>
+        <a class="btn" href="../Agendar%20Sesion.html">Agendar llamada de descubrimiento <span class="arrow" aria-hidden="true">→</span></a>
         <span class="cta-micro">30 min · sin costo · te contactamos en menos de 24 h</span>
       </div>
 
@@ -368,19 +410,43 @@
   </div>
 </main>
 
-<footer class="blog-footer">
-  <div class="blog-footer-inner">
-    <img src="../assets/cseekers-logo-black.png" alt="CSeekers" />
-    <div class="tag">Consistency Seekers · Google Ads · Meta Ads · SEO</div>
-    <div class="blog-footer-links">
-      <a href="../index.html">Inicio</a>
-      <a href="index.html">Blog</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Respaldo%20y%20sustento.html">Respaldo</a>
-      <a href="../Aviso%20de%20Privacidad.html">Aviso de privacidad</a>
+<!-- PIE -->
+<footer class="site-footer on-dark">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="footer-logo" aria-label="CSeekers, inicio"><img src="../assets/cseekers-logo-white.png" alt="" width="86" height="38" loading="lazy"></a>
+      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO optimizados al margen.</p>
+    </div>
+    <div>
+      <h2>Servicios</h2>
+      <ul>
+        <li><a href="../Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+        <li><a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+        <li><a href="../Gestion%20de%20SEO.html">SEO</a></li>
+        <li><a href="../Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>CSeekers</h2>
+      <ul>
+        <li><a href="../Respaldo%20y%20sustento.html">Nosotros</a></li>
+        <li><a href="../recursos/index.html">Recursos</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="../Agendar%20Sesion.html">Agendar sesión</a></li>
+        <li><a href="https://wa.me/525583939495" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
     </div>
   </div>
-  <div class="blog-footer-copy">© 2026 Consistency Seekers. Todos los derechos reservados.</div>
+  <div class="footer-copy"><span>© 2026 Consistency Seekers. Todos los derechos reservados.</span><a href="../Aviso%20de%20Privacidad.html">Aviso de privacidad</a></div>
 </footer>
+<!-- /PIE -->
+
+<script src="../nav.js"></script>
+<script src="blog.js"></script>
 </body>
 </html>

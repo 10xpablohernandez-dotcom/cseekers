@@ -1,6 +1,6 @@
 /* ============================================================
-   CSeekers Design System — global entry point
-   Consumidores enlazan SOLO este archivo.
+   CSeekers · Sistema de diseño v2.2, punto de entrada
+   Todas las páginas enlazan este archivo.
    Mantener como lista de @import (sin reglas inline).
    ============================================================ */
 
@@ -8,4 +8,6 @@
 @import "tokens/colors.css";
 @import "tokens/typography.css";
 @import "tokens/spacing.css";
+@import "tokens/effects.css";
 @import "tokens/base.css";
+@import "tokens/ui.css";

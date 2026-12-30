@@ -68,34 +68,10 @@ function tocFrom(body) {
   return out;
 }
 
-const NAV = `<nav class="blog-nav">
-  <div class="blog-nav-inner">
-    <a href="../index.html" aria-label="CSeekers inicio"><img src="../assets/cseekers-logo-black.png" alt="CSeekers" /></a>
-    <div class="blog-nav-links">
-      <a href="../Gestion%20de%20Google%20Ads.html">Google Ads</a>
-      <a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a>
-      <a href="../Gestion%20de%20SEO.html">SEO</a>
-      <a href="../Servicio%20de%20Diagnostico.html">Diagnostico</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Agendar%20Sesion.html" class="blog-nav-cta">Agendar llamada</a>
-    </div>
-  </div>
-</nav>`;
-
-const FOOTER = `<footer class="blog-footer">
-  <div class="blog-footer-inner">
-    <img src="../assets/cseekers-logo-black.png" alt="CSeekers" />
-    <div class="tag">Consistency Seekers · Google Ads · Meta Ads · SEO</div>
-    <div class="blog-footer-links">
-      <a href="../index.html">Inicio</a>
-      <a href="index.html">Blog</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Respaldo%20y%20sustento.html">Respaldo</a>
-      <a href="../Aviso%20de%20Privacidad.html">Aviso de privacidad</a>
-    </div>
-  </div>
-  <div class="blog-footer-copy">© 2026 Consistency Seekers. Todos los derechos reservados.</div>
-</footer>`;
+/* Menú y pie: los mismos de todo el sitio (scripts/site-chrome.js) */
+const { menu, pie } = require('./site-chrome.js');
+const NAV = menu({ root: '../', current: 'blog' });
+const FOOTER = pie({ root: '../' });
 
 const FECHA_LARGA = (iso) => {
   const meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -233,14 +209,13 @@ ${related
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../nav.css" />
 <link rel="stylesheet" href="blog.css" />
 <script type="application/ld+json">
 ${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2)}
 </script>
 </head>
 <body class="blog-body blog">
-<a href="#contenido" class="blog-skip">Saltar al contenido</a>
-
 ${NAV}
 
 <main id="contenido" class="blog-wrap">
@@ -264,10 +239,10 @@ ${NAV}
 
 ${body}
 ${faqHtml}
-      <div class="post-cta">
+      <div class="post-cta on-dark">
         <h2>${esc(meta.ctaTitle || '¿Tu canal funciona pero el negocio no lo siente?')}</h2>
         <p>${meta.ctaText || 'En una llamada de 30 minutos revisamos tus números reales y te decimos dónde está la fuga. Sin costo y sin compromiso de contratar.'}</p>
-        <a class="btn-cta" href="../Agendar%20Sesion.html">Agendar llamada de descubrimiento</a>
+        <a class="btn" href="../Agendar%20Sesion.html">Agendar llamada de descubrimiento <span class="arrow" aria-hidden="true">→</span></a>
         <span class="cta-micro">30 min · sin costo · te contactamos en menos de 24 h</span>
       </div>
 ${relatedHtml}
@@ -283,6 +258,9 @@ ${tocHtml}
 </main>
 
 ${FOOTER}
+
+<script src="../nav.js"></script>
+<script src="blog.js"></script>
 </body>
 </html>
 `;

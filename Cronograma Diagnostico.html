@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Cronograma · Diagnóstico ACOS — CSeekers</title>
+<title>Cronograma · Diagnóstico ACOS · CSeekers</title>
 <meta name="description" content="Día por día, entregable por entregable: esto es exactamente lo que pasa desde que pagas hasta que tienes tu veredicto en la mano. Si algo no está aquí, no lo prometimos." />
 <link rel="canonical" href="https://www.cseekers.com/Cronograma%20Diagnostico.html" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -11,7 +11,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="CSeekers" />
 <meta property="og:url" content="https://www.cseekers.com/Cronograma%20Diagnostico.html" />
-<meta property="og:title" content="Cronograma · Diagnóstico ACOS — CSeekers" />
+<meta property="og:title" content="Cronograma · Diagnóstico ACOS · CSeekers" />
 <meta property="og:description" content="Día por día, entregable por entregable: esto es exactamente lo que pasa desde que pagas hasta que tienes tu veredicto en la mano. Si algo no está aquí, no lo prometimos." />
 <meta property="og:image" content="https://cseekers.com/assets/og-cronograma.png" />
 <meta property="og:image:width" content="1920" />
@@ -19,171 +19,182 @@
 <meta property="og:image:type" content="image/png" />
 <meta property="og:locale" content="es_MX" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Cronograma · Diagnóstico ACOS — CSeekers" />
+<meta name="twitter:title" content="Cronograma · Diagnóstico ACOS · CSeekers" />
 <meta name="twitter:description" content="Día por día, entregable por entregable: esto es exactamente lo que pasa desde que pagas hasta que tienes tu veredicto en la mano. Si algo no está aquí, no lo prometimos." />
 <meta name="twitter:image" content="https://cseekers.com/assets/og-cronograma.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Design System CSeekers: fuente única de tokens -->
 <link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="home-acos.css" />
-<link rel="stylesheet" href="cronograma.css" />
 <link rel="stylesheet" href="nav.css" />
+<link rel="stylesheet" href="landing.css" />
+<link rel="stylesheet" href="cronograma.css" />
+<link rel="preload" as="image" href="assets/fondos/05-hangar.webp" fetchpriority="high" />
 </head>
 <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0a0a0a"/><circle cx="100" cy="100" r="60" fill="#39FF14"/><text x="100" y="112" font-family="monospace" font-size="40" fill="#0a0a0a" text-anchor="middle">10</text></svg></template>
 <body>
 
-<!-- NAV -->
-<nav class="topnav" id="topnav">
+<!-- MENU -->
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+<nav class="topnav topnav--oscuro" id="topnav" aria-label="Principal">
   <div class="nav-inner">
-    <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-black.png" alt="CSeekers" style="height:37.5px;width:auto;display:block"></a>
+    <a href="index.html" class="logo" aria-label="CSeekers, inicio"><img class="logo-tinta" src="assets/cseekers-logo-black.png" alt="" width="86" height="38"><img class="logo-luz" src="assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
     <ul class="nav-links">
       <li class="has-sub">
         <a href="index.html#servicios" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
         <ul class="subnav">
-          <li><a href="Gestion de Google Ads.html">Google Ads</a></li>
-          <li><a href="Gestion de Meta Ads.html">Meta Ads</a></li>
-          <li><a href="Gestion de SEO.html">SEO</a></li>
+          <li><a href="Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+          <li><a href="Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+          <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
         </ul>
       </li>
       <li><a href="index.html#metodo">Método</a></li>
-      <li><a href="Servicio de Diagnostico.html" aria-current="page">Diagnóstico</a></li>
+      <li><a href="Servicio%20de%20Diagnostico.html" aria-current="page">Diagnóstico</a></li>
       <li><a href="index.html#caso">Caso real</a></li>
       <li><a href="recursos/index.html">Recursos</a></li>
-      <li><a href="Respaldo y sustento.html">Nosotros</a></li>
+      <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
       <li><a href="index.html#faq">FAQ</a></li>
       <li><a href="blog/index.html">Blog</a></li>
     </ul>
     <div class="nav-actions">
-      <a href="Agendar Sesion.html" class="nav-cta">Agendar sesión →</a>
+      <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <button class="nav-burger" id="navBurger" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileSheet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
   </div>
 </nav>
-
-<!-- MOBILE SHEET -->
 <div class="sheet-backdrop" id="sheetBackdrop"></div>
-<aside class="mobile-sheet" id="mobileSheet" aria-hidden="true">
+<aside class="mobile-sheet on-dark" id="mobileSheet" role="dialog" aria-modal="true" aria-label="Menú" aria-hidden="true">
   <div class="sheet-head">
-    <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-white.png" alt="CSeekers" style="height:37.5px;width:auto;display:block"></a>
-    <button class="sheet-close" id="sheetClose" aria-label="Cerrar menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+    <a href="index.html" class="logo" aria-label="CSeekers, inicio"><img src="assets/cseekers-logo-white.png" alt="" width="86" height="38"></a>
+    <button class="sheet-close" id="sheetClose" type="button" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
     </button>
   </div>
-  <div class="sheet-divider"></div>
   <nav class="sheet-links" aria-label="Menú móvil">
     <a href="index.html#servicios">Servicios</a>
-    <a href="Gestion de Google Ads.html" class="sub">Google Ads</a>
-    <a href="Gestion de Meta Ads.html" class="sub">Meta Ads</a>
-    <a href="Gestion de SEO.html" class="sub">SEO</a>
+    <a href="Gestion%20de%20Google%20Ads.html" class="sub">Google Ads</a>
+    <a href="Gestion%20de%20Meta%20Ads.html" class="sub">Meta Ads</a>
+    <a href="Gestion%20de%20SEO.html" class="sub">SEO</a>
     <a href="index.html#metodo">Método</a>
-    <a href="Servicio de Diagnostico.html" aria-current="page">Diagnóstico</a>
+    <a href="Servicio%20de%20Diagnostico.html" aria-current="page">Diagnóstico</a>
     <a href="index.html#caso">Caso real</a>
     <a href="recursos/index.html">Recursos</a>
-    <a href="Respaldo y sustento.html">Nosotros</a>
+    <a href="Respaldo%20y%20sustento.html">Nosotros</a>
     <a href="index.html#faq">FAQ</a>
     <a href="blog/index.html">Blog</a>
   </nav>
   <div class="sheet-ctas">
-    <a href="Agendar Sesion.html" class="nav-cta">Agendar sesión →</a>
+    <a href="Agendar%20Sesion.html" class="nav-cta">Agendar sesión <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </aside>
+<!-- /MENU -->
+
+<main id="contenido">
 
 <!-- M1 · HERO -->
-<header class="hero crono-hero" id="top" data-screen-label="Hero cronograma">
-  <video class="hero-video" src="https://videos.pexels.com/video-files/34350488/14552905_1920_1080_30fps.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
-  <div class="hero-scrim"></div>
-  <div class="blob tl breathe"></div>
-  <div class="container">
-    <span class="hero-kicker" id="heroKicker" data-text="CRONOGRAMA · DIAGNÓSTICO ACOS"><span class="txt"></span><span class="caret" aria-hidden="true"></span></span>
-    <h1 class="reveal d1"><span class="num-10" data-target="10">0</span> días hábiles. <span class="soft">Cero adivinanzas.</span></h1>
-    <p class="hero-sub reveal d2">Esto es exactamente lo que pasa desde que pagas hasta que tienes tu veredicto en la mano. Día por día, entregable por entregable. Si algo no está aquí, no lo prometimos.</p>
-    <span class="micro reveal d3">Tu tiempo total requerido: <strong>&lt; 2 horas</strong></span>
+<header class="hero escena on-dark" id="top">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="eyebrow">CRONOGRAMA · DIAGNÓSTICO ACOS</div>
+      <h1 class="cs-split"><b><span data-target="10">10</span> días hábiles.</b> Cero adivinanzas.</h1>
+      <p class="hero-sub">Esto es exactamente lo que pasa desde que pagas hasta que tienes tu veredicto en la mano. Día por día, entregable por entregable. Si algo no está aquí, no lo prometimos.</p>
+      <p class="crono-tiempo">Tu tiempo total requerido: <strong>&lt; 2 horas</strong></p>
+    </div>
   </div>
-  <a href="#verdad" class="scroll-cue" aria-label="Bajar a la siguiente sección">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"></path><path d="m5 13 7 7 7-7"></path></svg>
-  </a>
+  <div class="escena-media" aria-hidden="true"><img src="assets/fondos/05-hangar.webp" alt="" width="1200" height="1600" fetchpriority="high" /></div>
 </header>
 
 <!-- M2 · LA VERDAD INCÓMODA -->
-<section class="truth" id="verdad" data-screen-label="La verdad incómoda">
+<section class="truth" id="verdad">
   <div class="container">
     <div class="section-head reveal">
-      <span class="kicker">La verdad incómoda</span>
-      <h2>Diseñamos un protocolo de <span class="strike16">16 semanas</span>. <span class="soft">Lo matamos nosotros mismos.</span></h2>
+      <div class="eyebrow">La verdad incómoda</div>
+      <h2 class="cs-split">Diseñamos un protocolo de <span class="strike16">16 semanas</span>. <b class="salto">Lo matamos nosotros mismos.</b></h2>
     </div>
-    <p class="body reveal d1">La primera versión de ACOS era un programa de 4 meses y 50 entregables. Impresionaba en la propuesta. Tenía un problema: obligaba al cliente a esperar semanas para recibir el valor que decide todo — <strong>saber si su negocio puede escalar y dónde está fugando dinero.</strong></p>
-    <p class="body reveal d2">Así que lo invertimos. La verdad financiera completa va primero, en 10 días, a una fracción del precio. Y la ejecución (pauta, creativos, optimización) solo se activa cuando los números dicen que tiene sentido — nunca antes.</p>
-    <p class="truth-close reveal d3">Nadie debería pagar 4 meses para saber si puede escalar. <strong class="glow10">Se sabe en 10 días.</strong></p>
+    <p class="body reveal d1">La primera versión de ACOS era un programa de 4 meses y 50 entregables. Impresionaba en la propuesta. Tenía un problema: obligaba al cliente a esperar semanas para recibir el valor que decide todo: <strong>saber si su negocio puede escalar y dónde está fugando dinero.</strong></p>
+    <p class="body reveal d2">Así que lo invertimos. La verdad financiera completa va primero, en 10 días, a una fracción del precio. Y la ejecución (pauta, creativos, optimización) solo se activa cuando los números dicen que tiene sentido, nunca antes.</p>
+    <p class="truth-close reveal d3">Nadie debería pagar 4 meses para saber si puede escalar. <strong>Se sabe en 10 días.</strong></p>
   </div>
 </section>
 
 <!-- M3 · TIMELINE DÍA POR DÍA -->
-<section class="proceso" id="proceso" data-screen-label="Día por día">
+<section class="proceso" id="proceso">
   <div class="container">
     <div class="section-head reveal">
-      <span class="kicker">El proceso</span>
-      <h2>Día por día. <span class="soft">Sin letras chicas.</span></h2>
+      <div class="eyebrow">El proceso</div>
+      <h2 class="cs-split">Día por día. <b class="salto">Sin letras chicas.</b></h2>
     </div>
     <div class="tl-wrap">
       <div class="tl-rail"><div class="tl-fill"></div></div>
       <div class="tl-item">
-        <div class="tl-dot">DÍA<br>0</div>
-        <h3><span class="day">Día 0</span> · Pago confirmado</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Día 0</span>
+        <h3>Pago confirmado</h3>
         <p>Recibes la lista de accesos (todo de solo lectura: Shopify, Meta, Google, GA4, costos por SKU). El reloj de los 10 días arranca cuando entra el último acceso.</p>
-        <span class="tl-deliv">Entregable: checklist de accesos + calendario del proyecto</span>
+        </div>
+        <div class="tl-deliv"><span>Entregable</span>checklist de accesos + calendario del proyecto</div>
       </div>
       <div class="tl-item">
-        <div class="tl-dot">DÍAS<br>1–2</div>
-        <h3><span class="day">Días 1–2</span> · Kickoff + ingesta de datos</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Días 1–2</span>
+        <h3>Kickoff + ingesta de datos</h3>
         <p>Llamada de kickoff (45 min): contexto de negocio, metas, temporadas, inventario. Del otro lado, conectamos y validamos tus datos: órdenes, costos, campañas.</p>
-        <span class="tl-deliv">Entregable: baseline de datos validada</span>
+        </div>
+        <div class="tl-deliv"><span>Entregable</span>baseline de datos validada</div>
       </div>
       <div class="tl-item">
-        <div class="tl-dot">DÍAS<br>3–5</div>
-        <h3><span class="day">Días 3–5</span> · Unit Economics + auditorías</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Días 3–5</span>
+        <h3>Unit Economics + auditorías</h3>
         <p>Se construye tu Unit Economics maestro: margen real por SKU, categoría y canal. En paralelo: auditoría técnica de Shopify (velocidad, checkout, apps) y auditoría de cuentas Meta + Google (estructura, eventos, tracking).</p>
-        <span class="tl-deliv">Entregables: UE maestro (.xlsx) · 2 auditorías (checklist con severidad)</span>
+        </div>
+        <div class="tl-deliv"><span>Entregables</span>UE maestro (.xlsx) · 2 auditorías (checklist con severidad)</div>
       </div>
       <div class="tl-item">
-        <div class="tl-dot">DÍAS<br>6–7</div>
-        <h3><span class="day">Días 6–7</span> · Mapa de fugas</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Días 6–7</span>
+        <h3>Mapa de fugas</h3>
         <p>Cruzamos todo: dónde se escapa el dinero, cuánto por punto de fuga, en qué orden atacarlo. Jerarquizado por pesos recuperables, no por opinión.</p>
-        <span class="tl-deliv">Entregable: mapa de fugas jerarquizado</span>
+        </div>
+        <div class="tl-deliv"><span>Entregable</span>mapa de fugas jerarquizado</div>
       </div>
       <div class="tl-item">
-        <div class="tl-dot">DÍAS<br>8–9</div>
-        <h3><span class="day">Días 8–9</span> · Quick-wins + veredicto</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Días 8–9</span>
+        <h3>Quick-wins + veredicto</h3>
         <p>Las acciones de impacto inmediato (&lt;7 días de implementación, impacto cuantificado) y la resolución go/no-go: si tu operación está lista para escalar, o qué arreglar primero y en qué orden.</p>
-        <span class="tl-deliv">Entregables: plan quick-wins · veredicto go/no-go</span>
+        </div>
+        <div class="tl-deliv"><span>Entregables</span>plan quick-wins · veredicto go/no-go</div>
       </div>
       <div class="tl-item">
-        <div class="tl-dot">DÍA<br>10</div>
-        <h3><span class="day">Día 10</span> · Sesión de lectura de resultados</h3>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-cuerpo"><span class="day">Día 10</span>
+        <h3>Sesión de lectura de resultados</h3>
         <p>60 minutos, tú y quien decida contigo. Recorremos los hallazgos, los números y el veredicto. Sales sabiendo exactamente qué hacer, con nosotros o sin nosotros.</p>
-        <span class="tl-deliv">Entregable: sesión ejecutiva + documento completo, tuyo para siempre</span>
+        </div>
+        <div class="tl-deliv"><span>Entregable</span>sesión ejecutiva + documento completo, tuyo para siempre</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- M4 · QUÉ PASA DESPUÉS DEL DÍA 10 -->
-<section class="despues" id="despues" data-screen-label="Después del día 10">
+<section class="despues" id="despues">
   <div class="container">
     <div class="section-head reveal">
-      <span class="kicker">El camino continúa</span>
-      <h2>El día 10 hay dos caminos. <span class="soft">Los dos son buenos.</span></h2>
+      <div class="eyebrow">El camino continúa</div>
+      <h2 class="cs-split">El día 10 hay dos caminos. <b class="salto">Los dos son buenos.</b></h2>
     </div>
     <div class="paths-grid">
       <div class="path-card reveal d1">
         <span class="path-tag">Camino A</span>
         <h3>Ejecutas por tu cuenta.</h3>
         <p>El diagnóstico es 100% accionable sin nosotros: mapa, prioridades y quick-wins quedan en tus manos. Muchos clientes hacen exactamente eso.</p>
-        <p><strong style="color: var(--black);">Cero presión, cero suscripción disfrazada.</strong></p>
+        <p><strong>Cero presión, cero suscripción disfrazada.</strong></p>
       </div>
-      <div class="path-card engine reveal d2">
+      <div class="path-card engine on-dark reveal d2">
         <span class="path-tag">Camino B · desde $18,000/mes</span>
         <h3>Ejecutamos contigo: Ads Engine.</h3>
         <p>Solo disponible con veredicto "go": el operador que ya vio tus números por dentro se queda a operarlos.</p>
@@ -194,11 +205,11 @@
           <li><strong>Acceso a CSeekers Analytics</strong>: herramienta interna de reporte en tiempo real</li>
           <li><strong>1 sesión quincenal de decisiones</strong>: 45 min, qué escalar, qué apagar, qué probar</li>
         </ul>
-        <div class="conds">
-          <span class="cond-line" data-text="MÍNIMO 3 MESES"><span class="txt"></span><span class="caret" aria-hidden="true"></span></span>
-          <span class="cond-line" data-text="CUPO: ÚnICAMENTE 3 LUGARES DISPONIBLES"><span class="txt"></span><span class="caret" aria-hidden="true"></span></span>
-          <span class="cond-line" data-text="TU DIAGNÓSTICO DE $14,900 SE ACREDITA AL 100% SI ENTRAS DENTRO DE LOS PRÓXIMOS 15 DÍAS"><span class="txt"></span><span class="caret" aria-hidden="true"></span></span>
-        </div>
+        <ul class="conds">
+          <li>Mínimo 3 meses</li>
+          <li>Cupo: únicamente 3 lugares disponibles</li>
+          <li>Tu diagnóstico de $14,900 se acredita al 100% si entras dentro de los próximos 15 días</li>
+        </ul>
       </div>
     </div>
     <div class="credit-bar-wrap reveal">
@@ -213,10 +224,10 @@
 </section>
 
 <!-- M5 · TU INVERSIÓN DE TIEMPO -->
-<section class="tiempo" id="tiempo" data-screen-label="Tu inversión de tiempo">
+<section class="tiempo" id="tiempo">
   <div class="container">
     <div class="section-head reveal">
-      <h2>Tu parte del trabajo: <span class="soft">menos de 2 horas.</span></h2>
+      <h2 class="cs-split">Tu parte del trabajo: <b class="salto">menos de 2 horas.</b></h2>
     </div>
     <div class="time-grid">
       <div class="time-card reveal d1">
@@ -252,14 +263,14 @@
 </section>
 
 <!-- RECAP · PRECIO + GARANTÍA -->
-<section class="recap" data-screen-label="Precio y garantía">
+<section class="offer recap on-dark">
   <div class="container">
     <div class="recap-grid">
-      <div class="recap-price reveal">
+      <div class="price-card reveal">
         <span class="badge">Diagnóstico ACOS</span>
         <div class="amount">$14,900<span class="iva">MXN + IVA</span></div>
         <div class="duration">10 días hábiles · cobramos 50% al arrancar y 50% restante 24h antes del veredicto</div>
-        <a href="Agendar Sesion.html" class="btn">Quiero mi diagnóstico <span class="arrow">→</span></a>
+        <a href="Agendar Sesion.html" class="btn lg">Quiero mi diagnóstico <span class="arrow">→</span></a>
       </div>
       <div class="guarantee-card reveal d1">
         <div class="guarantee-icon" aria-hidden="true">
@@ -273,66 +284,85 @@
 </section>
 
 <!-- M6 · FAQ DEL PROCESO -->
-<section class="faq" id="faq" data-screen-label="FAQ proceso">
+<section class="faq" id="faq">
   <div class="container">
     <div class="section-head reveal">
-      <h2>FAQ del proceso.</h2>
+      <h2 class="cs-split"><b>FAQ del proceso.</b></h2>
     </div>
     <div class="faq-list">
-      <div class="faq-item open reveal d1">
-        <button class="faq-q"><span>¿Cuándo arrancan mis 10 días?</span><span class="plus" aria-hidden="true">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">Cuando entra el último acceso. Con el checklist del día 0, la mayoría lo resuelve en 2–3 días.</div></div>
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-1"><span>¿Cuándo arrancan mis 10 días?</span><span class="icon"><svg class="chv-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><svg class="chv-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></span></button>
+        <div class="faq-a" id="faq-1"><div class="faq-a-inner">Cuando entra el último acceso. Con el checklist del día 0, la mayoría lo resuelve en 2–3 días.</div></div>
       </div>
-      <div class="faq-item reveal d2">
-        <button class="faq-q"><span>¿Y si mis datos están desordenados (no tengo costos por SKU)?</span><span class="plus" aria-hidden="true">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">Se detecta en la llamada de descubrimiento, antes de que pagues. Si faltan piezas, te decimos qué armar primero: no cobramos por diagnosticar a ciegas.</div></div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2"><span>¿Y si mis datos están desordenados (no tengo costos por SKU)?</span><span class="icon"><svg class="chv-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><svg class="chv-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></span></button>
+        <div class="faq-a" id="faq-2"><div class="faq-a-inner">Se detecta en la llamada de descubrimiento, antes de que pagues. Si faltan piezas, te decimos qué armar primero: no cobramos por diagnosticar a ciegas.</div></div>
       </div>
-      <div class="faq-item reveal d3">
-        <button class="faq-q"><span>¿El diagnóstico toca mis campañas?</span><span class="plus" aria-hidden="true">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">No. Todo es de lectura. Nada se pausa, nada se modifica. Tu operación sigue intacta.</div></div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3"><span>¿El diagnóstico toca mis campañas?</span><span class="icon"><svg class="chv-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><svg class="chv-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></span></button>
+        <div class="faq-a" id="faq-3"><div class="faq-a-inner">No. Todo es de lectura. Nada se pausa, nada se modifica. Tu operación sigue intacta.</div></div>
       </div>
-      <div class="faq-item reveal d4">
-        <button class="faq-q"><span>¿Puedo entrar directo a Ads Engine sin diagnóstico?</span><span class="plus" aria-hidden="true">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">No. Operar pauta sin unit economics es apostar tu dinero, y no apostamos con dinero ajeno.</div></div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4"><span>¿Puedo entrar directo a Ads Engine sin diagnóstico?</span><span class="icon"><svg class="chv-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><svg class="chv-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></span></button>
+        <div class="faq-a" id="faq-4"><div class="faq-a-inner">No. Operar pauta sin unit economics es apostar tu dinero, y no apostamos con dinero ajeno.</div></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- M7 · CTA FINAL -->
-<section class="final" id="final" data-screen-label="CTA final">
-  <div class="blob br breathe"></div>
+<section class="closing on-dark" id="final">
   <div class="container">
-    <span class="kicker reveal">Siguiente paso</span>
-    <h2 class="reveal d1">¿Viste algo aquí que no puedas responder de tu propia tienda?</h2>
+    <div class="eyebrow reveal">Siguiente paso</div>
+    <h2 class="cs-split reveal d1"><b>¿Viste algo aquí que no puedas responder de tu propia tienda?</b></h2>
     <p class="body reveal d2">Esa es exactamente la señal. La llamada dura 30 minutos y te dice si el diagnóstico te sirve, o si todavía no.</p>
-    <div class="reveal d3">
-      <a href="Agendar Sesion.html" class="btn">Agendar llamada de descubrimiento <span class="arrow">→</span></a>
+    <div class="cta-stack reveal d3">
+      <a href="Agendar Sesion.html" class="btn lg">Agendar llamada de descubrimiento <span class="arrow">→</span></a>
       <span class="btn-micro">Únicamente 3 lugares disponibles · priorizamos foco y profundidad</span>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div>
-      <a href="index.html" class="logo" aria-label="CSeekers"><img src="assets/cseekers-logo-black.png" alt="CSeekers" style="height:37.5px;width:auto;display:block"></a>
-      <p class="footer-tag">CSeekers · Consultoría comercial de eCommerce · México</p>
-    </div>
-    <ul class="footer-links">
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="Servicio de Diagnostico.html#caso">Caso</a></li>
-      <li><a href="blog/index.html">Blog</a></li>
-      <li><a href="Agendar Sesion.html">Agendar</a></li>
-      <li><a href="https://wa.me/525583939495" target="_blank" rel="noopener">Contacto / WhatsApp</a></li>
-      <li><a href="Aviso de Privacidad.html">Aviso de privacidad</a></li>
-    </ul>
-  </div>
-  <div class="footer-copy">© 2026 CSeekers. Todos los derechos reservados.</div>
-</footer>
+</main>
 
-<script src="home-acos.js"></script>
+<!-- PIE -->
+<footer class="site-footer on-dark">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo" aria-label="CSeekers, inicio"><img src="assets/cseekers-logo-white.png" alt="" width="86" height="38" loading="lazy"></a>
+      <p class="footer-tag">Consistency Seekers. Google Ads, Meta Ads y SEO optimizados al margen.</p>
+    </div>
+    <div>
+      <h2>Servicios</h2>
+      <ul>
+        <li><a href="Gestion%20de%20Google%20Ads.html">Google Ads</a></li>
+        <li><a href="Gestion%20de%20Meta%20Ads.html">Meta Ads</a></li>
+        <li><a href="Gestion%20de%20SEO.html">SEO</a></li>
+        <li><a href="Servicio%20de%20Diagnostico.html">Diagnóstico</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>CSeekers</h2>
+      <ul>
+        <li><a href="Respaldo%20y%20sustento.html">Nosotros</a></li>
+        <li><a href="recursos/index.html">Recursos</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="Agendar%20Sesion.html">Agendar sesión</a></li>
+        <li><a href="https://wa.me/525583939495" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-copy"><span>© 2026 Consistency Seekers. Todos los derechos reservados.</span><a href="Aviso%20de%20Privacidad.html">Aviso de privacidad</a></div>
+</footer>
+<!-- /PIE -->
+
+<script src="nav.js"></script>
+<script src="landing.js"></script>
 <script src="cronograma.js"></script>
 </body>
 </html>

@@ -16,6 +16,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { menu, pie } = require('./site-chrome.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const BLOG = path.join(ROOT, 'blog');
@@ -91,6 +92,7 @@ const html = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../nav.css" />
 <link rel="stylesheet" href="blog.css" />
 <script type="application/ld+json">
 ${JSON.stringify(
@@ -130,21 +132,7 @@ ${JSON.stringify(
 </script>
 </head>
 <body class="blog-body blog">
-<a href="#contenido" class="blog-skip">Saltar al contenido</a>
-
-<nav class="blog-nav">
-  <div class="blog-nav-inner">
-    <a href="../index.html" aria-label="CSeekers inicio"><img src="../assets/cseekers-logo-black.png" alt="CSeekers" /></a>
-    <div class="blog-nav-links">
-      <a href="../Gestion%20de%20Google%20Ads.html">Google Ads</a>
-      <a href="../Gestion%20de%20Meta%20Ads.html">Meta Ads</a>
-      <a href="../Gestion%20de%20SEO.html">SEO</a>
-      <a href="../Servicio%20de%20Diagnostico.html">Diagnostico</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Agendar%20Sesion.html" class="blog-nav-cta">Agendar llamada</a>
-    </div>
-  </div>
-</nav>
+${menu({ root: '../', current: 'blog' })}
 
 <main id="contenido" class="blog-wrap">
   <nav class="blog-crumbs" aria-label="Ruta de navegacion">
@@ -152,8 +140,8 @@ ${JSON.stringify(
   </nav>
 
   <div class="hub-head">
-    <h1>Lo que casi nadie te dice de tu pauta y tu SEO.</h1>
-    <p>Articulos escritos desde dentro de cuentas reales, con presupuesto real y margen real en juego. Sin humo, sin ROAS de vanidad y sin prometer lo que no se puede sostener.</p>
+    <h1 class="cs-split">Lo que casi nadie te dice <b>de tu pauta y tu SEO.</b></h1>
+    <p>Artículos escritos desde dentro de cuentas reales, con presupuesto real y margen real en juego. Sin humo, sin ROAS de vanidad y sin prometer lo que no se puede sostener.</p>
   </div>
 
   <div class="hub-filters" role="group" aria-label="Filtrar por tema">
@@ -165,19 +153,9 @@ ${items}
   </ul>
 </main>
 
-<footer class="blog-footer">
-  <div class="blog-footer-inner">
-    <img src="../assets/cseekers-logo-black.png" alt="CSeekers" />
-    <div class="tag">Consistency Seekers · Google Ads · Meta Ads · SEO</div>
-    <div class="blog-footer-links">
-      <a href="../index.html">Inicio</a>
-      <a href="../recursos/index.html">Recursos</a>
-      <a href="../Respaldo%20y%20sustento.html">Respaldo</a>
-      <a href="../Aviso%20de%20Privacidad.html">Aviso de privacidad</a>
-    </div>
-  </div>
-  <div class="blog-footer-copy">© 2026 Consistency Seekers. Todos los derechos reservados.</div>
-</footer>
+${pie({ root: '../' })}
+
+<script src="../nav.js"></script>
 
 <script>
   // Filtro por cluster. Sin dependencias: muestra u oculta <li>.

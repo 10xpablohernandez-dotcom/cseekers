@@ -12,7 +12,8 @@
   --font-body:    "Inter", system-ui, -apple-system, sans-serif;
   --font-mono:    "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
 
-  /* Weights */
+  /* Pesos */
+  --fw-display-light: 400;  /* voz ligera del titular a dos voces */
   --fw-regular: 400;
   --fw-medium:  500;
   --fw-semibold: 600;
@@ -49,4 +50,7 @@
   --lh-snug:    1.2;
   --lh-body:    1.5;
   --lh-relaxed: 1.6;
+
+  /* Dato protagonista */
+  --role-stat-size: clamp(32px, 3.6vw, 48px);
 }

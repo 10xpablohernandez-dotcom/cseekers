@@ -1,0 +1,91 @@
+/* CSeekers · Componentes compartidos por todas las páginas
+   Botones, foco visible, titular a dos voces, panel de luz, listas con
+   ícono, aparición al hacer scroll y pie de página. */
+
+/* ---------- Foco visible ---------- */
+:focus-visible { outline: 3px solid var(--green-ink); outline-offset: 3px; border-radius: var(--radius); }
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--green); }
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 18px 28px;
+  font-family: var(--font-body); font-size: 16px; font-weight: 700; line-height: 1.2;
+  letter-spacing: -0.005em; text-align: center; text-decoration: none;
+  color: var(--black); background: var(--color-action);
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  cursor: pointer;
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), background var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--glow-accent); }
+.btn:active { transform: none; box-shadow: none; }
+.btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+.btn .arrow { transition: transform var(--dur) var(--ease); }
+.btn:hover .arrow { transform: translateX(4px); }
+.btn.sm { padding: 11px 18px; font-size: 14px; }
+.btn.lg { padding: 21px 34px; font-size: 18px; }
+.btn.outline { background: transparent; color: var(--black); border-color: var(--black); }
+.btn.outline:hover { background: var(--black); color: #fff; box-shadow: none; }
+.on-dark .btn.outline { color: #fff; border-color: rgba(255,255,255,0.45); }
+.on-dark .btn.outline:hover { background: #fff; color: var(--black); border-color: #fff; }
+.btn.ghost { background: transparent; box-shadow: none; }
+.btn.ghost:hover { background: var(--green-haze); box-shadow: none; }
+@media (max-width: 560px) { .btn.lg { padding: 19px 16px; gap: 8px; font-size: 16px; } }
+
+/* ---------- Titular a dos voces: la ligera plantea, la pesada resuelve ---------- */
+.cs-split { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.042em; word-spacing: 0.06em; line-height: 1.02; text-wrap: balance; }
+.cs-split b, .cs-split strong { font-weight: 800; }
+/* .salto: la segunda frase cae completa a su propio renglón si no cabe */
+.cs-split .salto { display: inline-block; }
+.cs-dim { color: var(--text-dim-dark); }
+.cs-dim--light { color: var(--text-dim-light); }
+
+/* ---------- Panel vivo: UN dato protagonista ---------- */
+.cs-panel { position: relative; overflow: hidden; border-radius: var(--radius-xl); background: var(--grad-panel); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.13), var(--glow-panel); }
+.cs-panel--light { background: var(--grad-panel-light); color: var(--ink); box-shadow: inset 0 0 0 1px var(--gray-line), 0 30px 60px -34px rgba(0,0,0,.25); }
+
+/* ---------- Portada con escena ----------
+   La imagen ocupa el lado derecho y se funde con el fondo; el texto queda
+   en la sombra. En celular la escena baja y cierra la portada. */
+.escena { position: relative; overflow: hidden; background: var(--black); color: #fff; }
+.escena--clara { background: var(--green-ice); color: var(--black); }
+.escena-media { position: absolute; top: 0; right: 0; bottom: 0; width: min(54%, 940px); z-index: 0; pointer-events: none; }
+.escena-media img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 46%); mask-image: linear-gradient(90deg, transparent 0, #000 46%);
+}
+@media (max-width: 900px) {
+  .escena-media { position: relative; width: 100%; height: 320px; margin-top: -24px; }
+  .escena-media img { object-position: 50% 92%; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 42%); mask-image: linear-gradient(180deg, transparent 0, #000 42%); }
+}
+
+/* ---------- Aparición ---------- */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity var(--dur-reveal) var(--ease), transform var(--dur-reveal) var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: 0.06s; }
+.reveal.d2 { transition-delay: 0.12s; }
+.reveal.d3 { transition-delay: 0.18s; }
+.reveal.d4 { transition-delay: 0.24s; }
+@media (scripting: none) { .reveal { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* ---------- Pie de página ---------- */
+.site-footer { position: relative; z-index: 5; background: var(--black); color: rgba(255,255,255,0.72); padding: 72px 0 32px; border-top: 1px solid rgba(255,255,255,0.10); }
+.site-footer .footer-inner { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px 32px; }
+.site-footer .footer-logo img { display: block; height: 37.5px; width: auto; }
+.site-footer .footer-tag { margin-top: 16px; max-width: 280px; font-size: 14px; line-height: 1.55; }
+.site-footer h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; line-height: 1.4; text-transform: uppercase; color: var(--text-dim-dark); margin-bottom: 14px; }
+.site-footer ul { list-style: none; }
+.site-footer li a { display: inline-block; padding: 7px 0; font-size: 15px; color: rgba(255,255,255,0.86); text-decoration: none; }
+.site-footer li a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--green); text-underline-offset: 5px; }
+.site-footer .footer-copy { max-width: var(--container); margin: 56px auto 0; padding: 24px var(--gutter) 0; font-size: 13px; color: var(--text-dim-dark); display: flex; justify-content: space-between; gap: 12px 32px; flex-wrap: wrap; }
+.site-footer .footer-copy a { color: inherit; }
+@media (max-width: 860px) {
+  .site-footer .footer-inner { grid-template-columns: 1fr 1fr; padding: 0 var(--gutter-mobile); }
+  .site-footer .footer-brand { grid-column: 1 / -1; }
+  .site-footer .footer-copy { padding-left: var(--gutter-mobile); padding-right: var(--gutter-mobile); }
+}
